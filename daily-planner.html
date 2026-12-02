@@ -22,7 +22,7 @@
     .lo-btn.cream:hover  { opacity: .88; }
     .lo-btn.cream-outline{ background: transparent; color: var(--cream); border: 1px solid rgba(253,251,247,.30); }
     .lo-btn.cream-outline:hover { background: rgba(253,251,247,.10); }
-    .lo-btn.sage { background: linear-gradient(135deg, var(--sage), var(--sage-deep)); color: #fff; box-shadow: 0 4px 18px rgba(90,107,79,.28); }
+    .lo-btn.sage { background: linear-gradient(135deg, var(--sage), var(--fill)); color: #fff; box-shadow: 0 4px 18px rgba(90,107,79,.28); }
     .lo-btn.sage:hover { transform: translateY(-1px); }
 
     .beta-badge {
@@ -118,7 +118,7 @@
       align-items: center;
       gap: 10px;
       padding: 10px 14px;
-      background: linear-gradient(180deg, var(--cream-dark), rgba(247,244,238,.86));
+      background: var(--cream-dark);
       border-bottom: 1px solid var(--border);
     }
     .dp-window .lights { display: flex; gap: 6px; }
@@ -134,7 +134,7 @@
       letter-spacing: 0.04em;
     }
     .dp-window .screen {
-      background: #fff;
+      background: var(--surface);
       min-height: 340px;
       display: flex;
       align-items: center;
@@ -179,7 +179,7 @@
     .dp-problem p:last-child { margin: 0; }
     .dp-stat-stack { display: flex; flex-direction: column; gap: 14px; }
     .dp-stat-card {
-      background: #fff;
+      background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 16px;
       padding: 20px 22px;
@@ -303,7 +303,7 @@
       gap: 14px;
     }
     .dp-feat {
-      background: #fff;
+      background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 16px;
       padding: 22px;
@@ -433,7 +433,7 @@
 
     /* ---- Subjects sidebar visual ---- */
     .dp-subjects-visual {
-      background: #fff;
+      background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 18px;
       overflow: hidden;

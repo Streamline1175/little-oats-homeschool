@@ -16,3 +16,4 @@ venv/
 # Backend runtime data (lives on the Pi, not in git)
 analytics_data.json
 *.bak-*
+drafts/

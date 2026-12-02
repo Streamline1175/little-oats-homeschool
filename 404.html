@@ -39,6 +39,27 @@
       --border: rgba(90, 107, 79, 0.16);
       --card: rgba(255, 255, 255, 0.72);
       --shadow: 0 12px 40px rgba(44, 36, 22, 0.08);
+      --card-edge: rgba(255, 255, 255, 0.8);
+      --btn: #2f5d3a;
+      color-scheme: light;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        color-scheme: dark;
+        --cream: #151a16;
+        --cream-dark: #101411;
+        --sage-deep: #a9d3a6;
+        --sage-deeper: #356a41;
+        --btn: #3f7a4b;
+        --sage-light: #2a3a2b;
+        --ink: #f2f1ea;
+        --ink-light: #d3d7cf;
+        --muted: #9aa197;
+        --border: rgba(214, 228, 205, 0.13);
+        --card: rgba(255, 255, 255, 0.05);
+        --card-edge: rgba(255, 255, 255, 0.09);
+        --shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+      }
     }
     * { box-sizing: border-box; }
     html, body { margin: 0; min-height: 100%; }
@@ -59,7 +80,7 @@
       width: 100%;
       max-width: 420px;
       background: var(--card);
-      border: 1px solid rgba(255, 255, 255, 0.8);
+      border: 1px solid var(--card-edge);
       border-radius: 24px;
       box-shadow: var(--shadow);
       padding: 32px 24px 28px;
@@ -130,9 +151,9 @@
     }
     .btn + .btn { margin-top: 10px; }
     .btn-primary {
-      background: var(--sage-deep);
+      background: var(--btn);
       color: #fff;
-      border: 1px solid var(--sage-deep);
+      border: 1px solid var(--btn);
     }
     .btn-primary:hover, .btn-primary:focus-visible { background: var(--sage-deeper); }
     .btn-secondary {

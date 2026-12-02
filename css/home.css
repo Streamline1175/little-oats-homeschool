@@ -45,7 +45,7 @@ body {
   gap: 8px;
   padding: 6px 14px 6px 10px;
   border-radius: 999px;
-  background: #fff;
+  background: var(--surface);
   border: 1px solid var(--border);
   font-size: 12.5px;
   font-weight: 500;
@@ -79,6 +79,14 @@ body {
 }
 .lo-btn.primary { background: var(--ink); color: var(--cream); }
 .lo-btn.primary:hover { transform: translateY(-1px); box-shadow: 0 8px 22px rgba(44,36,22,.22); }
+/* On the dark ink panels the primary button flips to cream, otherwise it
+   is ink-on-ink and disappears. Keep this list in step with the panel
+   list in the dark-theme block of styles.css. */
+:is(.lo-quote, .lo-dl-bigcount, .prem-cta, .shop-featured, .pol-contact,
+    .tx-law-card, .tx-cta, .dp-privacy, .dp-cta-inner) .lo-btn.primary {
+  background: var(--cream);
+  color: var(--ink);
+}
 .lo-btn.outline { background: transparent; color: var(--ink); border-color: var(--border); }
 .lo-btn.outline:hover { background: var(--oat-light); }
 .lo-btn.ghost { background: transparent; color: var(--ink-light); }
@@ -97,7 +105,7 @@ body {
   justify-content: space-between;
   gap: 24px;
   padding: 14px var(--lo-pad);
-  background: rgba(253,251,247,.82);
+  background: var(--nav-bg);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border-bottom: 1px solid rgba(139,115,85,.10);
@@ -311,9 +319,9 @@ body {
   width: 100%;
   transition: background .2s, border-color .2s;
 }
-.lo-tour-item:hover { background: #fff; }
+.lo-tour-item:hover { background: var(--surface); }
 .lo-tour-item.active {
-  background: #fff;
+  background: var(--surface);
   border-color: var(--border);
   box-shadow: 0 1px 4px rgba(44,36,22,.05);
 }
@@ -343,7 +351,7 @@ body {
   overflow: hidden;
   background: var(--cream-dark);
   box-shadow:
-    0 1px 0 rgba(255,255,255,.5) inset,
+    0 1px 0 var(--bevel-hi) inset,
     0 28px 72px -16px rgba(44,36,22,.28),
     0 10px 28px -8px rgba(44,36,22,.16);
   border: 1px solid var(--border);
@@ -353,7 +361,7 @@ body {
   align-items: center;
   gap: 10px;
   padding: 10px 14px;
-  background: linear-gradient(180deg, var(--cream-dark), rgba(247,244,238,.85));
+  background: var(--cream-dark);
   border-bottom: 1px solid var(--border);
 }
 .lo-window .titlebar .lights { display: flex; gap: 6px; }
@@ -368,7 +376,7 @@ body {
   color: var(--muted);
   letter-spacing: 0.04em;
 }
-.lo-window .screen { background: #fff; line-height: 0; }
+.lo-window .screen { background: var(--surface); line-height: 0; }
 .lo-window .screen img { width: 100%; height: auto; display: block; object-fit: cover; object-position: top; }
 
 .lo-tour-caption {
@@ -397,7 +405,7 @@ body {
   width: 34px; height: 34px;
   border-radius: 10px;
   border: 1px solid var(--border);
-  background: #fff;
+  background: var(--surface);
   cursor: pointer;
   display: inline-flex;
   align-items: center;
@@ -511,7 +519,7 @@ body {
 .lo-quote .av {
   width: 38px; height: 38px;
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--sage-light), var(--sage-deep));
+  background: linear-gradient(135deg, var(--sage-light), var(--fill));
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -546,7 +554,7 @@ body {
   align-items: center;
   gap: 22px;
   padding: 14px 24px;
-  background: #fff;
+  background: var(--surface);
   border-radius: 999px;
   border: 1px solid var(--border);
   margin: 0 auto 28px;
@@ -649,7 +657,7 @@ body {
   margin-bottom: 40px;
 }
 .lo-dl-os-col {
-  background: #fff;
+  background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 20px;
   padding: 28px;
@@ -702,7 +710,7 @@ body {
 .lo-dl-os-bar span {
   display: block;
   height: 100%;
-  background: linear-gradient(90deg, var(--sage-light), var(--sage-deep));
+  background: linear-gradient(90deg, var(--sage-light), var(--fill));
   transition: width .8s ease;
 }
 .lo-dl-os-versions { display: flex; flex-direction: column; }
@@ -787,7 +795,7 @@ body {
   grid-template-columns: 180px 1fr;
   gap: 24px;
   align-items: center;
-  background: #fff;
+  background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 14px;
   padding: 20px 28px;
@@ -911,7 +919,7 @@ body {
   font-size: 13px;
   border: 1px solid var(--border);
   border-radius: 999px;
-  background: #fff;
+  background: var(--surface);
   color: var(--ink);
   outline: none;
   transition: border-color .15s;
