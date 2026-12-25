@@ -2240,7 +2240,7 @@ body:has(.container.legal) .site-footer {
   margin-top: 4rem;
 }
 
-/* ==================== Age Verification Modal ==================== */
+/* ==================== Age Confirmation ==================== */
 .age-modal-overlay {
   position: fixed;
   inset: 0;
@@ -2260,6 +2260,8 @@ body:has(.container.legal) .site-footer {
 .age-modal-overlay[aria-hidden="false"] {
   opacity: 1;
   visibility: visible;
+  /* Visible at once, so the button can take focus while it fades in. */
+  transition: opacity 0.3s ease, visibility 0s;
 }
 
 .age-modal {
@@ -2298,52 +2300,7 @@ body:has(.container.legal) .site-footer {
   color: var(--muted);
   font-size: 0.9375rem;
   line-height: 1.6;
-  margin-bottom: 1.5rem;
-}
-
-.dob-select-group {
-  display: flex;
-  gap: 0.75rem;
-}
-
-.dob-field {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-}
-
-.dob-field label {
-  font-size: 0.8125rem;
-  font-weight: 600;
-  color: var(--ink-light);
-}
-
-.dob-field select {
-  padding: 0.75rem 1rem;
-  font-size: 0.9375rem;
-  font-family: var(--font-body);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-sm);
-  background: var(--oat-light);
-  color: var(--ink);
-  cursor: pointer;
-  transition: border-color 0.2s ease, box-shadow 0.2s ease;
-}
-
-.dob-field select:focus {
-  outline: none;
-  border-color: var(--sage);
-  box-shadow: 0 0 0 3px rgba(122, 139, 111, 0.15);
-}
-
-.age-modal-error {
-  color: #c0392b;
-  font-size: 0.875rem;
-  font-weight: 500;
-  text-align: center;
-  margin-top: 1rem;
-  min-height: 1.25rem;
+  margin: 0;
 }
 
 .age-modal-actions {
@@ -2351,7 +2308,7 @@ body:has(.container.legal) .site-footer {
   gap: 1rem;
 }
 
-.age-modal-actions .btn {
+.age-modal-actions .lo-btn {
   flex: 1;
 }
 
@@ -2359,15 +2316,6 @@ body:has(.container.legal) .site-footer {
 @media (max-width: 480px) {
   .age-modal {
     padding: 1.5rem;
-  }
-
-  .dob-select-group {
-    flex-direction: column;
-    gap: 1rem;
-  }
-
-  .dob-field select {
-    padding: 1rem;
   }
 
   .age-modal-actions {

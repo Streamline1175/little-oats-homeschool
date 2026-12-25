@@ -12,7 +12,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/png" href="assets/web/favicon-192.png" />
 
-  <link rel="stylesheet" href="css/styles.css?v=20261201a" />
+  <link rel="stylesheet" href="css/styles.css?v=20261225b" />
   <link rel="stylesheet" href="css/home.css?v=20261201a" />
   <link rel="stylesheet" href="css/site.css?v=20261225a" />
   <link rel="stylesheet" href="css/mobile.css?v=20260801a" />
@@ -313,37 +313,24 @@
 })();
 </script>
 
-<script src="js/main.js"></script>
 <script src="js/site.js?v=20261202a"></script>
 
-<!-- Age Verification Modal -->
+<!-- Age confirmation, shown before an OatSmart download -->
 <div id="age-modal-overlay" class="age-modal-overlay" aria-hidden="true">
-  <div class="age-modal" role="dialog" aria-labelledby="age-modal-title" aria-modal="true">
-    <div class="age-modal-header"><h3 id="age-modal-title">Age Verification Required</h3></div>
+  <div class="age-modal" role="dialog" aria-labelledby="age-modal-title" aria-describedby="age-modal-text" aria-modal="true">
+    <div class="age-modal-header"><h3 id="age-modal-title">Before you download</h3></div>
     <div class="age-modal-body">
-      <p>This application is intended for adults. Please enter your date of birth to verify you are 18 years or older.</p>
-      <div class="dob-select-group">
-        <div class="dob-field">
-          <label for="dob-month">Month</label>
-          <select id="dob-month" required>
-            <option value="">Month</option>
-            <option value="0">January</option><option value="1">February</option><option value="2">March</option>
-            <option value="3">April</option><option value="4">May</option><option value="5">June</option>
-            <option value="6">July</option><option value="7">August</option><option value="8">September</option>
-            <option value="9">October</option><option value="10">November</option><option value="11">December</option>
-          </select>
-        </div>
-        <div class="dob-field"><label for="dob-day">Day</label><select id="dob-day" required><option value="">Day</option></select></div>
-        <div class="dob-field"><label for="dob-year">Year</label><select id="dob-year" required><option value="">Year</option></select></div>
-      </div>
-      <p id="age-error" class="age-modal-error" aria-live="polite"></p>
+      <p id="age-modal-text">OatSmart is made for parents and other adults. Please confirm that you&rsquo;re 18 or older.</p>
     </div>
     <div class="age-modal-actions">
-      <button type="button" id="age-cancel-btn" class="btn outline">Cancel</button>
-      <button type="button" id="age-verify-btn" class="btn primary">Verify Age</button>
+      <button type="button" id="age-cancel-btn" class="lo-btn outline">Cancel</button>
+      <button type="button" id="age-verify-btn" class="lo-btn primary">I&rsquo;m 18 or older</button>
     </div>
   </div>
 </div>
+
+<!-- After the dialog above: main.js looks it up as soon as it loads. -->
+<script src="js/main.js?v=20261225b"></script>
 
 </body>
 </html>
