@@ -5,10 +5,10 @@
   const dropdownToggle = document.querySelector('.dropdown-toggle');
 
   function closeMenus() {
-    navLinks.classList.remove('open');
-    menuToggle.setAttribute('aria-expanded', 'false');
-    dropdown.classList.remove('open');
-    dropdownToggle.setAttribute('aria-expanded', 'false');
+    navLinks?.classList.remove('open');
+    menuToggle?.setAttribute('aria-expanded', 'false');
+    dropdown?.classList.remove('open');
+    dropdownToggle?.setAttribute('aria-expanded', 'false');
   }
 
   menuToggle?.addEventListener('click', () => {
@@ -23,9 +23,9 @@
   });
 
   document.addEventListener('click', (e) => {
-    if (!dropdown.contains(e.target)) {
+    if (dropdown && !dropdown.contains(e.target)) {
       dropdown.classList.remove('open');
-      dropdownToggle.setAttribute('aria-expanded', 'false');
+      dropdownToggle?.setAttribute('aria-expanded', 'false');
     }
   });
 

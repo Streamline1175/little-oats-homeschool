@@ -114,7 +114,7 @@
 
   <!-- Download -->
   <div class="bevel-card download" id="download">
-    <div class="bevel-media"><img src="assets/web/dashboard-slide-4.webp" alt="OatSmart dashboard preview" width="1400" height="934" /></div>
+    <div class="bevel-media"><img src="assets/web/oatsmart-dashboard.webp" alt="The OatSmart dashboard: one student's day, stars and reading" width="1600" height="1000" /></div>
     <span class="bevel-badge">Free 7-day trial</span>
     <h3>Download OatSmart</h3>
     <p>Download the app and choose a plan inside it. Every plan is free for 7 days. The trial starts at checkout, and you can cancel before it ends.</p>
@@ -140,8 +140,8 @@
 
   <!-- Premium -->
   <a class="bevel-card premium" href="premium.html" style="text-decoration:none">
-    <div class="bevel-media contain">
-      <img src="assets/web/slide-7.webp" alt="OatSmart premium activities preview" width="1400" height="934" />
+    <div class="bevel-media">
+      <img src="assets/web/oatsmart-solar-system.webp" alt="The 3D solar system in OatSmart, looking at Earth" width="1600" height="1000" />
     </div>
     <span class="bevel-badge">Complete plan</span>
     <h3>Records and Premium together</h3>
@@ -201,7 +201,7 @@
       </button>
       <button class="lo-tour-item" role="tab" aria-selected="false" aria-controls="tour-panel" data-slide="1">
         <span class="num">02</span>
-        <div><h4>A daily overview that fits your family</h4><p>Drag-and-drop widgets surface grades, goals, assignments, and reminders at a glance.</p></div>
+        <div><h4>A daily overview that fits your family</h4><p>Today's plan, stars and reading at a glance, with the cards you choose.</p></div>
       </button>
       <button class="lo-tour-item" role="tab" aria-selected="false" aria-controls="tour-panel" data-slide="2">
         <span class="num">03</span>
@@ -213,7 +213,7 @@
       </button>
       <button class="lo-tour-item" role="tab" aria-selected="false" aria-controls="tour-panel" data-slide="4">
         <span class="num">05</span>
-        <div><h4>Beautiful report cards</h4><p>Generate professional, parent-signed records. Export polished PDFs ready for any state.</p></div>
+        <div><h4>Beautiful report cards</h4><p>Attendance and weekly summaries too. Print them or save PDFs.</p></div>
       </button>
       <button class="lo-tour-item" role="tab" aria-selected="false" aria-controls="tour-panel" data-slide="5">
         <span class="num">06</span>
@@ -225,11 +225,11 @@
       <div class="lo-window">
         <div class="titlebar">
           <div class="lights"><span></span><span></span><span></span></div>
-          <div class="url" id="tour-url">oatsmart.app · learners</div>
+          <div class="url" id="tour-url">OatSmart · Learners</div>
           <div style="width:30px"></div>
         </div>
         <div class="screen">
-          <img id="tour-img" src="assets/web/slide-2.webp" alt="Multiple user profiles interface" width="1280" height="800" loading="eager" />
+          <img id="tour-img" src="assets/web/oatsmart-learners.webp" alt="Three students, each with their own profile" width="1600" height="1000" loading="eager" />
         </div>
       </div>
       <div class="lo-tour-caption">
@@ -293,12 +293,12 @@
 /* ---- Feature tour ----------------------------------------- */
 (function () {
   var slides = [
-    { src: 'assets/web/slide-2.webp',            pill: 'Learners',    alt: 'Multiple user profiles',         url: 'oatsmart.app · learners'    },
-    { src: 'assets/web/dashboard-slide-3.webp',  pill: 'Dashboard',   alt: 'Customizable dashboard overview',    url: 'oatsmart.app · dashboard'   },
-    { src: 'assets/web/dashboard-slide-4.webp',  pill: 'Assignments', alt: 'Assignment tracking and management', url: 'oatsmart.app · assignments'  },
-    { src: 'assets/web/book-log-slide-5.webp',   pill: 'Book Log',    alt: 'Book log for tracking reading',      url: 'oatsmart.app · book-log'    },
-    { src: 'assets/web/reports-slide-6.webp',    pill: 'Reports',     alt: 'Generate report cards and records',  url: 'oatsmart.app · reports'     },
-    { src: 'assets/web/slide-7.webp',            pill: 'Premium',     alt: 'Premium educational activities',     url: 'oatsmart.app · premium'     },
+    { src: 'assets/web/oatsmart-learners.webp', pill: 'Learners', alt: "Three students, each with their own profile", url: 'OatSmart · Learners' },
+    { src: 'assets/web/oatsmart-dashboard.webp', pill: 'Dashboard', alt: "One student's day, with work due, stars and reading", url: 'OatSmart · Dashboard' },
+    { src: 'assets/web/oatsmart-assignments.webp', pill: 'Assignments', alt: "A list of assignments, to do and done", url: 'OatSmart · Assignments' },
+    { src: 'assets/web/oatsmart-book-log.webp', pill: 'Book Log', alt: "The book log, with a reading streak and badges", url: 'OatSmart · Book Log' },
+    { src: 'assets/web/oatsmart-reports.webp', pill: 'Reports', alt: "A report card, ready to print or save as a PDF", url: 'OatSmart · Reports' },
+    { src: 'assets/web/oatsmart-activities.webp', pill: 'Premium', alt: "Lessons, worksheets and games", url: 'OatSmart · Premium' },
   ];
   var current  = 0;
   var img      = document.getElementById('tour-img');
@@ -355,7 +355,7 @@
 </div>
 
 <!-- After the dialog above: main.js looks it up as soon as it loads. -->
-<script src="js/main.js?v=20261225b"></script>
+<script src="js/main.js?v=20261226a"></script>
 
 </body>
 </html>
