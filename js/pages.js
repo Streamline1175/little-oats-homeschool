@@ -27,7 +27,9 @@
   var picture = document.getElementById('tour-picture');
   var rooms = all('[data-picture]');
   rooms.forEach(function (b) {
-    b.addEventListener('click', function () { press(rooms, b); picture.src = b.dataset.picture; picture.alt = b.dataset.alt; });
+    b.addEventListener('click', function () { press(rooms, b); picture.src = b.dataset.picture; picture.alt = b.dataset.alt;
+      if (picture.getBoundingClientRect().top < 0) picture.scrollIntoView({ block: 'start', behavior: 'smooth' });
+    });
   });
 
   /* ---- Monthly or yearly ---- */

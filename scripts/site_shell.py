@@ -7,7 +7,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-STYLES = '<link rel="stylesheet" href="css/layout.css?v=20261226a" />'
+STYLES = '<link rel="stylesheet" href="css/layout.css?v=20261226d" />'
 SCRIPT = 'js/site.js?v=20261226a'
 
 RECORDS = [('daily-work-tracker', 'tracker', 'Daily Work Tracker', 'Work, attendance and report cards'),

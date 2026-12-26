@@ -33,6 +33,8 @@
 .lh-apps[aria-expanded="true"] svg { transform: rotate(180deg); }
 .lh-nav > a.lh-try { margin-left: 14px; padding: 0 20px; border-radius: 999px; background: var(--lh-green-fill); color: #fff; font-weight: 600; }
 .lh-nav > a.lh-try:hover { filter: brightness(1.12); }
+/* A slow press on a phone should not highlight the words on a button. */
+.lh-menu, .lh-apps, .lh-btn, .lh-page button { -webkit-user-select: none; user-select: none; touch-action: manipulation; }
 .lh-menu { display: none; }
 .lh-panel { position: absolute; left: 0; right: 0; top: 100%; display: none; background: var(--lh-surface); border-bottom: 1px solid var(--lh-line); box-shadow: 0 24px 40px -20px rgba(20, 16, 8, .35); }
 .lh-panel.is-open { display: block; }
@@ -55,6 +57,9 @@
   .lh-nav.is-open { display: flex; }
   .lh-nav > a, .lh-apps { justify-content: space-between; min-height: 60px; padding: 0; border-radius: 0; border-top: 1px solid var(--lh-line); font-size: 20px; font-weight: 600; }
   .lh-nav > a:first-child { border-top: 0; }
+  /* The long list of apps comes after the other pages, so those are in view as soon as the menu opens. */
+  .lh-apps, .lh-panel { order: 1; }
+  .lh-nav > a.lh-try { order: 2; }
   .lh-nav > a:hover, .lh-apps:hover, .lh-apps[aria-expanded="true"] { background: none; }
   .lh-nav > a.lh-try { justify-content: center; min-height: 52px; margin: 10px 0 0; border: 0; border-radius: 999px; font-size: 17px; }
   .lh-panel { position: static; border: 0; box-shadow: none; background: none; }
@@ -192,7 +197,9 @@ body.lh-body { margin: 0; background: var(--lh-bg); -webkit-font-smoothing: anti
   .lh-sec { padding-block: 40px; }
   .lh-two, .lh-hero, .lh-tour { grid-template-columns: minmax(0, 1fr); }
   .lh-hero { gap: 28px; }
-  .lh-tour > img { position: static; grid-row: 1; }
+  /* The picture stays in view while the list under it scrolls, so a tap always shows what it did. */
+  .lh-tour { display: flex; flex-direction: column; align-items: stretch; }
+  .lh-tour > img { position: static; order: -1; }
 }
 @media (max-width: 640px) {
   .lh-in { padding-inline: 20px; }
@@ -209,6 +216,7 @@ body.lh-body { margin: 0; background: var(--lh-bg); -webkit-font-smoothing: anti
   .lh-switch { align-self: stretch; }
   .lh-switch button { flex: 1 1 auto; padding: 0 12px; }
 }
+@media (max-width: 960px) and (min-height: 600px) { .lh-tour > img { position: sticky; top: 8px; z-index: 1; box-shadow: 0 -60px 0 8px var(--lh-surface); } #tour h2 { position: relative; z-index: 2; } }
 /* On a phone the prices matter most, so "Good for" steps aside. */
 @media (max-width: 640px) {
   .lh-table { min-width: 0; font-size: 15px; }
