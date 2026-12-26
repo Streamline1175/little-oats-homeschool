@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Shop curriculum bundles, add-ons and OatSmart subscriptions from Little Oat Learners. Subscriptions are billed monthly, cancel anytime. Secure checkout via Polar." />
+  <meta name="description" content="Shop curriculum bundles, add-ons and OatSmart subscriptions from Little Oat Learners. Plans are free for 7 days, cancel anytime. Secure checkout via Polar." />
   <title>Shop | Little Oat Learners</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -565,7 +565,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Little Oat Learners" />
   <meta property="og:title" content="Shop" />
-  <meta property="og:description" content="Shop curriculum bundles, add-ons and OatSmart subscriptions from Little Oat Learners. Subscriptions are billed monthly, cancel anytime. Secure checkout via Polar." />
+  <meta property="og:description" content="Shop curriculum bundles, add-ons and OatSmart subscriptions from Little Oat Learners. Plans are free for 7 days, cancel anytime. Secure checkout via Polar." />
   <meta property="og:url" content="https://littleoatlearners.com/shop.html" />
   <meta property="og:image" content="https://littleoatlearners.com/assets/social/index.jpg" />
   <meta property="og:image:width" content="1200" />
@@ -589,7 +589,7 @@
     <li><a href="premium.html">Premium</a></li>
     <li><a href="shop.html" style="color:var(--sage-deep);font-weight:600">Shop</a></li>
     <li><a href="texas-standards.html">TX Homeschool Guide</a></li>
-    <li><a href="premium.html">Pricing</a></li>
+    <li><a href="oatsmart.html#plans">Pricing</a></li>
   </ul>
   <div class="nav-ctas">
     <a class="lo-btn primary sm" href="oatsmart.html#download">
@@ -610,14 +610,14 @@
       <h1>Tools and lessons that <em>play nicely</em> with OatSmart.</h1>
     </div>
     <div>
-      <p>Curriculum bundles and add-ons are one-time purchases with lifetime download access. Curriculum bundles import directly into the planner; activity packs unlock matching modules in the Premium suite.</p>
+      <p>Curriculum bundles and add-ons are one-time purchases with lifetime download access. Curriculum bundles import directly into the planner; activity packs unlock matching modules in the Premium suite. An OatSmart plan’s license key comes by email: <a href="oatsmart.html#download">download the app</a> and enter it there.</p>
     </div>
   </section>
 
   <!-- Featured banner (Premium License) -->
   <div class="shop-featured" id="shop-featured-banner" hidden style="display:none">
     <div class="shop-featured-copy">
-      <div class="shop-featured-eb">Featured · Monthly subscription</div>
+      <div class="shop-featured-eb">Free for 7 days · cancel anytime</div>
       <h2 id="feat-title">Premium Modules · Monthly</h2>
       <p id="feat-desc">Access all 11 interactive modules — Math Quiz, Spelling Bee, Solar System, USA Map, Typing Trainer, and more. Cancel anytime.</p>
       <div class="shop-featured-price">
@@ -632,7 +632,7 @@
         <a class="lo-btn cream-outline" href="premium.html">See all 11 modules →</a>
       </div>
     </div>
-    <div class="shop-featured-img" aria-hidden="true">Product art</div>
+    <div class="shop-featured-img" style="padding:0"><img src="assets/web/oatsmart-solar-system.webp" alt="Earth in the OatSmart solar system, with its facts beside it" width="1400" height="900" style="width:100%;height:100%;object-fit:cover;object-position:left center;display:block" /></div>
   </div>
 
   <!-- Filters -->
@@ -640,7 +640,7 @@
     <span class="filter-lbl">Category</span>
     <div class="chips" id="filter-chips">
       <button class="filter-chip active" data-cat="All">All</button>
-      <button class="filter-chip" data-cat="Premium">Premium</button>
+      <button class="filter-chip" data-cat="Plan">Plans</button>
       <button class="filter-chip" data-cat="Curriculum">Curriculum</button>
       <button class="filter-chip" data-cat="Unit Study">Unit Study</button>
       <button class="filter-chip" data-cat="Add-on">Add-on</button>
@@ -687,7 +687,7 @@
       </span>
       <div>
         <h3>Curriculum is yours to keep</h3>
-        <p>Curriculum bundles are one payment, with free updates and no subscription. OatSmart and Premium are billed monthly.</p>
+        <p>Curriculum bundles are one payment, with free updates and no subscription. OatSmart plans renew monthly or yearly until you cancel.</p>
       </div>
     </div>
   </div>
@@ -717,7 +717,7 @@
     <div>
       <h5>Resources</h5>
       <ul>
-        <li><a href="premium.html">Pricing</a></li>
+        <li><a href="oatsmart.html#plans">Pricing</a></li>
         <li><a href="policies.html#privacy">Privacy policy</a></li>
         <li><a href="policies.html#terms">Terms of service</a></li>
         <li><a href="mailto:support@littleoatlearners.com">Contact</a></li>
@@ -769,7 +769,7 @@
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="11" width="15" height="9" rx="2"/><path d="M8 11V8a4 4 0 1 1 8 0v3"/></svg>
       <span id="cart-checkout-label">Checkout · $0.00</span>
     </button>
-    <p class="cart-legal">Secure payment via Polar (built on Stripe). Subscriptions renew monthly until you cancel.</p>
+    <p class="cart-legal">Secure payment via Polar (built on Stripe). Plans start with a 7-day free trial, then renew monthly or yearly until you cancel.</p>
   </div>
 </div>
 
@@ -871,7 +871,7 @@ function addToCart(id) {
 
 function addFeaturedToCart() {
   var p = products.find(function(x) { return x.featured; }) ||
-          products.find(function(x) { return x.category === 'Premium'; });
+          products.find(function(x) { return x.category === 'Plan'; });
   if (p) addToCart(p.id);
 }
 
@@ -941,7 +941,7 @@ function renderGrid() {
 
   grid.innerHTML = filtered.map(function(p) {
     var inCart = isInCart(p.id);
-    var badgeCls = p.category === 'Premium' ? 'accent' : p.category === 'Add-on' ? 'wheat' : '';
+    var badgeCls = p.category === 'Plan' ? 'accent' : p.category === 'Add-on' ? 'wheat' : '';
     return '<div class="shop-product">' +
       '<div class="shop-product-media">' +
         (p.image ? '<img src="' + p.image + '" alt="' + p.title + '" style="width:100%;height:100%;object-fit:cover">' : 'Product art') +
@@ -1018,12 +1018,12 @@ fetch(PRODUCTS_API)
           description: d.description || '',
           price:       (d.price || '$0.00') + (d.is_subscription && d.interval ? (d.interval === 'year' ? '/yr' : '/mo') : ''),
           priceValue:  parseFloat(String(d.price || '0').replace(/[^0-9.]/g, '')) || 0,
-          category:    d.category || 'Curriculum',
+          category:    d.is_subscription ? 'Plan' : 'Curriculum',
           grade:       d.grade || '',
           subject:     d.subject || '',
           image:       d.image || '',
           buyUrl:      d.buyUrl || '',
-          featured:    d.category === 'Premium',
+          featured:    d.title === 'OatSmart Complete (Monthly)',
         };
       });
     }
@@ -1045,7 +1045,7 @@ function afterLoad() {
 
   /* Update featured banner */
   var feat = products.find(function(p) { return p.featured; }) ||
-             products.find(function(p) { return p.category === 'Premium'; });
+             products.find(function(p) { return p.category === 'Plan'; });
   if (feat) {
     var banner = $('shop-featured-banner'); banner.hidden = false; banner.style.display = '';
     var t = $('feat-title'); if (t) t.textContent = feat.title;
