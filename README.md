@@ -41,7 +41,8 @@ little-oats-homeschool/
 │   ├── styles.css      # Core styles & design system
 │   └── animations.css  # Animation utilities
 ├── js/
-│   └── main.js         # Interactive features
+│   ├── site.js         # Menu, Listen buttons, visit counts
+│   └── pages.js        # App finder, tour, prices and downloads
 ├── assets/
 │   └── favicon.svg     # Site favicon
 └── README.md           # This file

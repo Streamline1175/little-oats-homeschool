@@ -12,11 +12,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/png" href="assets/web/favicon-192.png" />
 
-  <link rel="stylesheet" href="css/styles.css?v=20261225b" />
-  <link rel="stylesheet" href="css/home.css?v=20261201a" />
-  <link rel="stylesheet" href="css/site.css?v=20261225a" />
-  <link rel="stylesheet" href="css/mobile.css?v=20260801a" />
 
+  <link rel="stylesheet" href="css/layout.css?v=20261226a" />
   <link rel="canonical" href="https://littleoatlearners.com/oatsmart.html" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Little Oat Learners" />
@@ -30,332 +27,131 @@
   <meta name="twitter:card" content="summary_large_image" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "OatSmart", "description": "Desktop homeschool software for grades, book logs, calendars and report cards. Works offline and keeps records on your computer. Free for 7 days.", "url": "https://littleoatlearners.com/oatsmart.html", "image": "https://littleoatlearners.com/assets/social/oatsmart.jpg", "operatingSystem": "macOS, Windows, Linux", "applicationCategory": "EducationalApplication", "publisher": {"@type": "Organization", "name": "Little Oat LLC", "url": "https://littleoatlearners.com/", "logo": "https://littleoatlearners.com/assets/little-oat-llc-logo.png"}}</script>
 </head>
-<body>
+<body class="lh-body">
 
-<header class="site-header">
-
-  <a class="site-banner sub" href="index.html">
-
-    <img src="assets/web/website-sub-banner-strip.webp" alt="Little Oat LLC" width="1920" height="317" />
-
-  </a>
-  <nav class="site-nav" aria-label="Primary navigation">
-    <button class="nav-toggle" aria-expanded="false" aria-controls="site-menu">Menu ▾</button>
-    <ul class="nav-menu" id="site-menu">
-      <li><a href="index.html">Home</a></li>
-      <li class="has-dropdown">
-        <a href="software.html" aria-current="page">Software &amp; Mobile Apps
-          <svg class="caret" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-        </a>
-        <ul class="dropdown">
-          <li><a href="software.html"><span class="d-title">All software &amp; apps</span></a></li>
-          <li class="d-divider" role="separator"></li>
-          <li><a href="oatsmart.html"><span class="d-title">OatSmart</span><span class="d-sub">Desktop app · Mac · Windows · Linux</span></a></li>
-          <li><a href="star-chart.html"><span class="d-title">Star Chart</span><span class="d-sub">Mobile app · reward charts</span></a></li>
-          <li><a href="daily-work-tracker.html"><span class="d-title">Daily Work Tracker</span><span class="d-sub">Mobile app · daily assignments</span></a></li>
-          <li><a href="little-oat-books.html"><span class="d-title">Little Oat Books</span><span class="d-sub">Mobile app · reading log</span></a></li>
-          <li><a href="coop-connect.html"><span class="d-title">Coop Connect</span><span class="d-sub">Mobile app · homeschool co-ops</span></a></li>
-          <li><a href="little-oat-phonics.html"><span class="d-title">Little Oat Reading</span><span class="d-sub">Mobile app · phonics flashcards</span></a></li>
-          <li><a class="is-soon"><span class="d-title">Little Oat Worksheets</span><span class="d-sub">Mobile app · Coming soon</span></a></li>
-          <li><a href="little-oat-math.html"><span class="d-title">Little Oat Math</span><span class="d-sub">Mobile app · math practice</span></a></li>
-          <li><a href="little-oat-grammar.html"><span class="d-title">Little Oat Grammar</span><span class="d-sub">Mobile app · Coming soon</span></a></li>
-          <li><a href="little-oat-writing.html"><span class="d-title">Little Oat Writing</span><span class="d-sub">Mobile app · Coming soon</span></a></li>
-          <li><a href="my-home-garden.html"><span class="d-title">My Home Garden</span><span class="d-sub">Mobile app · Coming soon</span></a></li>
-        </ul>
-      </li>
-      <li class="has-dropdown">
-        <a href="curriculum.html">Curriculum
-          <svg class="caret" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-        </a>
-        <ul class="dropdown">
-          <li><a href="curriculum.html"><span class="d-title">About the curriculum</span></a></li>
-          <li><a href="free-homeschool-printables.html"><span class="d-title">Free printables</span><span class="d-sub">Attendance, planner, logs</span></a></li>
-          <li class="d-divider" role="separator"></li>
-          <li><a class="is-soon"><span class="d-title">Reading &amp; Phonics</span><span class="d-sub">Coming soon</span></a></li>
-          <li><a class="is-soon"><span class="d-title">Writing</span><span class="d-sub">Coming soon</span></a></li>
-          <li><a class="is-soon"><span class="d-title">Math</span><span class="d-sub">Coming soon</span></a></li>
-          <li><a class="is-soon"><span class="d-title">Dual Language</span><span class="d-sub">Coming soon</span></a></li>
-        </ul>
-      </li>
-            <li class="has-dropdown">
-        <a href="blog.html">Blog
-          <svg class="caret" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-        </a>
-        <ul class="dropdown">
-          <li><a href="blog.html"><span class="d-title">All posts</span></a></li>
-          <li class="d-divider" role="separator"></li>
-          <li><a href="blog-welcome.html"><span class="d-title">Welcome to Little Oat</span><span class="d-sub">Where I share our journey</span></a></li>
-          <li><a href="texas-standards.html"><span class="d-title">Homeschooling in Texas</span><span class="d-sub">What the law asks of you</span></a></li>
-          <li><a href="blog-daily-work-tracker.html"><span class="d-title">Why I built the Daily Work Tracker</span><span class="d-sub">The story behind the app</span></a></li>
-          <li><a href="blog-apps-work-together.html"><span class="d-title">How the apps work together</span><span class="d-sub">Reading, math, books and the tracker</span></a></li>
-          <li><a href="how-to-homeschool-kindergarten.html"><span class="d-title">How to homeschool kindergarten</span><span class="d-sub">What I learned with my first two</span></a></li>
-          <li><a href="homeschool-record-keeping.html"><span class="d-title">Homeschool record keeping</span><span class="d-sub">What I track and what I skip</span></a></li>
-        </ul>
-      </li>
-
-    </ul>
-  </nav>
-</header>
-
-<!-- ============================================================
-     COMPACT HERO
-     ============================================================ -->
-<section class="oat-hero">
-  <span class="lo-eyebrow">Desktop app · Mac · Windows · Linux</span>
-  <h1>OatSmart</h1>
-  <p>A calm, local-first desktop app for the whole homeschool — learners, grades, book logs, calendars, and beautiful report cards, all in one tidy place.</p>
-</section>
-
-<!-- ============================================================
-     TWO BEVELED ACTION CARDS
-     ============================================================ -->
-<section class="oat-band" aria-label="Get OatSmart">
-  <div class="oat-actions">
-
-  <!-- Download -->
-  <div class="bevel-card download" id="download">
-    <div class="bevel-media"><img src="assets/web/oatsmart-dashboard.webp" alt="The OatSmart dashboard: one student's day, stars and reading" width="1600" height="1000" /></div>
-    <span class="bevel-badge">Free 7-day trial</span>
-    <h3>Download OatSmart</h3>
-    <p>Download the app and choose a plan inside it. Every plan is free for 7 days. The trial starts at checkout, and you can cancel before it ends.</p>
-    <div class="bevel-spacer"></div>
-    <p class="dl-note">Already have a license key? Download the app and enter it there.</p>
-    <div class="dl-buttons">
-      <a id="download-mac-link" class="bevel-btn sage os-btn" data-os="mac" href="https://github.com/Streamline1175/homeschool-releases/releases/latest">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
-        Download for Mac
-      </a>
-      <a id="download-win-link" class="bevel-btn sage os-btn" data-os="win" href="https://github.com/Streamline1175/homeschool-releases/releases/latest">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M0,0H11.377V11.372H0ZM12.623,0H24V11.372H12.623ZM0,12.623H11.377V24H0Zm12.623,0H24V24H12.623"/></svg>
-        Windows
-      </a>
-      <a id="download-linux-link" class="bevel-btn sage os-btn" data-os="linux" href="https://github.com/Streamline1175/homeschool-releases/releases/latest">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.504 0c-.155 0-.315.008-.48.021-4.226.333-3.105 4.807-3.17 6.298-.076 1.092-.3 1.953-1.05 3.02-.885 1.051-2.127 2.75-2.716 4.521-.278.832-.41 1.684-.287 2.489a.424.424 0 00-.11.135c-.26.268-.45.6-.663.839-.199.199-.485.267-.797.4-.313.136-.658.269-.864.68-.09.189-.136.394-.132.602 0 .199.027.4.055.536.058.399.116.728.04.97-.249.68-.28 1.145-.106 1.484.174.334.535.47.94.601.81.2 1.91.135 2.774.6.926.466 1.866.67 2.616.47.526-.116.97-.464 1.208-.946.587-.003 1.23-.269 2.26-.334.699-.058 1.574.267 2.577.2.025.134.063.198.114.333l.003.003c.391.778 1.113 1.132 1.884 1.071.771-.06 1.592-.536 2.257-1.306.631-.765 1.683-1.084 2.378-1.503.348-.199.629-.469.649-.853.023-.4-.2-.811-.714-1.376v-.097l-.003-.003c-.17-.2-.25-.535-.338-.926-.085-.401-.182-.786-.492-1.046h-.003c-.059-.054-.123-.067-.188-.135a.357.357 0 00-.19-.064c.431-1.278.264-2.55-.173-3.694-.533-1.41-1.465-2.638-2.175-3.483-.796-1.005-1.576-1.957-1.56-3.368.026-2.152.236-6.133-3.544-6.139zm.529 3.405h.013c.213 0 .396.062.584.198.19.135.33.332.438.533.105.259.158.459.166.724 0-.02.006-.04.006-.06v.105a.086.086 0 01-.004-.021l-.004-.024a1.807 1.807 0 01-.15.706.953.953 0 01-.213.335.71.71 0 00-.088-.042c-.104-.045-.198-.064-.284-.133a1.312 1.312 0 00-.22-.066c.05-.06.146-.133.183-.198.053-.128.082-.264.088-.402v-.02a1.21 1.21 0 00-.061-.4c-.045-.134-.101-.2-.183-.333-.084-.066-.167-.132-.267-.132h-.016c-.093 0-.176.03-.262.132a.8.8 0 00-.205.334 1.18 1.18 0 00-.09.4v.019c.002.089.008.179.02.267-.193-.067-.438-.135-.607-.202a1.635 1.635 0 01-.018-.2v-.02a1.772 1.772 0 01.15-.768c.082-.22.232-.406.43-.533a.985.985 0 01.594-.2zm-2.962.059h.036c.142 0 .27.048.399.135.146.129.264.288.344.465.09.199.14.4.153.667v.004c.007.134.006.2-.002.266v.08c-.03.007-.056.018-.083.024-.152.055-.274.135-.393.2.012-.09.013-.18.003-.267v-.015c-.012-.133-.04-.2-.082-.333a.613.613 0 00-.166-.267.248.248 0 00-.183-.064h-.021c-.071.006-.13.04-.186.132a.552.552 0 00-.12.27.944.944 0 00-.023.33v.015c.012.135.037.2.08.334.046.134.098.2.166.268.01.009.02.018.034.024-.07.057-.117.07-.176.136a.304.304 0 01-.131.068 2.62 2.62 0 01-.275-.402 1.772 1.772 0 01-.155-.667 1.759 1.759 0 01.08-.668 1.43 1.43 0 01.283-.535c.128-.133.26-.2.418-.2zm1.37 1.706c.332 0 .733.065 1.216.399.293.2.523.269 1.052.468h.003c.255.136.405.266.478.399v-.131a.571.571 0 01.016.47c-.123.31-.516.643-1.063.842v.002c-.268.135-.501.333-.775.465-.276.135-.588.292-1.012.267a1.139 1.139 0 01-.448-.067 3.566 3.566 0 01-.322-.198c-.195-.135-.363-.332-.612-.465v-.005h-.005c-.4-.246-.616-.512-.686-.71-.07-.268-.005-.47.193-.6.224-.135.38-.271.483-.336.104-.074.143-.102.176-.131h.002v-.003c.169-.202.436-.47.839-.601.139-.036.294-.065.466-.065zm2.8 2.142c.358 1.417 1.196 3.475 1.735 4.473.286.534.855 1.659 1.102 3.024.156-.005.33.018.513.064.646-1.671-.546-3.467-1.089-3.966-.22-.2-.232-.335-.123-.335.59.534 1.365 1.572 1.646 2.757.13.535.16 1.104.021 1.67.067.028.135.06.205.067 1.032.534 1.413.938 1.23 1.537v-.043c-.06-.003-.12 0-.18 0h-.016c.151-.467-.182-.825-1.065-1.224-.915-.4-1.646-.336-1.77.465-.008.043-.013.066-.018.135-.068.023-.139.053-.209.064-.43.268-.662.669-.793 1.187-.13.533-.17 1.156-.205 1.869v.003c-.02.334-.17.838-.319 1.35-1.5 1.072-3.58 1.538-5.348.334a2.645 2.645 0 00-.402-.533 1.45 1.45 0 00-.275-.333c.182 0 .338-.03.465-.067a.615.615 0 00.314-.334c.108-.267 0-.697-.345-1.163-.345-.467-.931-.995-1.788-1.521-.63-.4-.986-.87-1.15-1.396-.165-.534-.143-1.085-.015-1.645.245-1.07.873-2.11 1.274-2.763.107-.065.037.135-.408.974-.396.751-1.14 2.497-.122 3.854a8.123 8.123 0 01.647-2.876c.564-1.278 1.743-3.504 1.836-5.268.048.036.217.135.289.202.218.133.38.333.59.465.21.201.477.335.876.335.039.003.075.006.11.006.412 0 .73-.134.997-.268.29-.134.52-.334.74-.4h.005c.467-.135.835-.402 1.044-.7zm2.185 8.958c.037.6.343 1.245.882 1.377.588.134 1.434-.333 1.791-.765l.211-.01c.315-.007.577.01.847.268l.003.003c.208.199.305.53.391.876.085.4.154.78.409 1.066.486.527.645.906.636 1.14l.003-.007v.018l-.003-.012c-.015.262-.185.396-.498.595-.63.401-1.746.712-2.457 1.57-.618.737-1.37 1.14-2.036 1.191-.664.053-1.237-.2-1.574-.898l-.005-.003c-.21-.4-.12-1.025.056-1.69.176-.668.428-1.344.463-1.897.037-.714.076-1.335.195-1.814.12-.465.308-.797.641-.984l.045-.022zm-10.814.049h.01c.053 0 .105.005.157.014.376.055.706.333 1.023.752l.91 1.664.003.003c.243.533.754 1.064 1.189 1.637.434.598.77 1.131.729 1.57v.006c-.057.744-.48 1.148-1.125 1.294-.645.135-1.52.002-2.395-.464-.968-.536-2.118-.469-2.857-.602-.369-.066-.61-.2-.723-.4-.11-.2-.113-.602.123-1.23v-.004l.002-.003c.117-.334.03-.752-.027-1.118-.055-.401-.083-.71.043-.94.16-.334.396-.4.69-.533.294-.135.64-.202.915-.47h.002v-.002c.256-.268.445-.601.668-.838.19-.201.38-.336.663-.336zm7.159-9.074c-.435.201-.945.535-1.488.535-.542 0-.97-.267-1.28-.466-.154-.134-.28-.268-.373-.335-.164-.134-.144-.333-.074-.333.109.016.129.134.199.2.096.066.215.2.36.333.292.2.68.467 1.167.467.485 0 1.053-.267 1.398-.466.195-.135.445-.334.648-.467.156-.136.149-.267.279-.267.128.016.034.134-.147.332a8.097 8.097 0 01-.69.468zm-1.082-1.583V5.64c-.006-.02.013-.042.029-.05.074-.043.18-.027.26.004.063 0 .16.067.15.135-.006.049-.085.066-.135.066-.055 0-.092-.043-.141-.068-.052-.018-.146-.008-.163-.065zm-.551 0c-.02.058-.113.049-.166.066-.047.025-.086.068-.14.068-.05 0-.13-.02-.136-.068-.01-.066.088-.133.15-.133.08-.031.184-.047.259-.005.019.009.036.03.03.05v.02h.003z"/></svg>
-        Linux
-      </a>
-    </div>
-    <p class="dl-note dl-needs">The Mac version needs an Apple chip (M1 or newer).</p>
-    <p class="dl-note"><strong id="dl-total-count">—</strong> downloads so far · from $4.99 a month per family</p>
-  </div>
-
-  <!-- Premium -->
-  <a class="bevel-card premium" href="premium.html" style="text-decoration:none">
-    <div class="bevel-media">
-      <img src="assets/web/oatsmart-solar-system.webp" alt="The 3D solar system in OatSmart, looking at Earth" width="1600" height="1000" />
-    </div>
-    <span class="bevel-badge">Complete plan</span>
-    <h3>Records and Premium together</h3>
-    <p>Math, Reading and Grammar lessons, writing pages, worksheets, games and Oatie Coach — for the families who want more.</p>
-    <div class="bevel-spacer"></div>
-    <span class="bevel-btn purple card-btn" role="button">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.6 6.8 19.1l1-5.8-4.3-4.1 5.9-.9z"/></svg>
-      See what's in Premium
-    </span>
-    <p class="dl-note">$14.99 a month or $149 a year · records included</p>
-  </a>
-
-  </div>
-</section>
-
-<!-- ============================================================
-     PLANS
-     ============================================================ -->
-<section class="oat-band" id="plans" aria-labelledby="plans-title">
-  <h2 id="plans-title" style="font-family:var(--font-display);font-size:clamp(28px,4vw,40px);letter-spacing:-0.025em;color:var(--ink);text-align:center;margin:0 0 8px;padding:0 16px">Two plans, for the whole family.</h2>
-  <p style="text-align:center;color:var(--ink-light);margin:0 0 24px">Both are free for 7 days, renew until you cancel, and cover every student you have.</p>
-  <div class="oat-actions">
-    <div class="bevel-card download">
-      <span class="bevel-badge">Records</span>
-      <h3>$4.99 a month or $49 a year</h3>
-      <p>Planner, calendar and attendance. Assignments, tests and grades. Report cards to print. Book log and star chart.</p>
-      <div class="bevel-spacer"></div>
-      <a class="bevel-btn sage card-btn" href="#download">Download and start the trial</a>
-    </div>
-    <div class="bevel-card premium">
-      <span class="bevel-badge">Complete</span>
-      <h3>$14.99 a month or $149 a year</h3>
-      <p>Everything in Records, and all of Premium: Math, Reading and Grammar lessons, writing, worksheets, games, and Oatie Coach on your own computer.</p>
-      <div class="bevel-spacer"></div>
-      <a class="bevel-btn purple card-btn" href="#download">Download and start the trial</a>
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
-     SLIDESHOW / FEATURE TOUR
-     ============================================================ -->
-<section id="tour" class="lo-tour">
-  <div class="head">
-    <div>
-      <span class="lo-eyebrow">A quick tour</span>
-      <h2>Six calm rooms in <em style="font-style:italic;color:var(--sage-deep);font-weight:500">one</em> homeschool app.</h2>
-    </div>
-    <p>OatSmart runs locally, works without internet, and quietly handles the parts of homeschooling you'd rather not think about.</p>
-  </div>
-
-  <div class="lo-tour-stage">
-    <div class="lo-tour-list" id="tour-list" role="tablist" aria-label="Feature tour">
-      <button class="lo-tour-item active" role="tab" aria-selected="true" aria-controls="tour-panel" data-slide="0">
-        <span class="num">01</span>
-        <div><h4>Multiple user profiles</h4><p>Every child gets their own private profile with progress, calendars, and reports kept clearly separate.</p></div>
-      </button>
-      <button class="lo-tour-item" role="tab" aria-selected="false" aria-controls="tour-panel" data-slide="1">
-        <span class="num">02</span>
-        <div><h4>A daily overview that fits your family</h4><p>Today's plan, stars and reading at a glance, with the cards you choose.</p></div>
-      </button>
-      <button class="lo-tour-item" role="tab" aria-selected="false" aria-controls="tour-panel" data-slide="2">
-        <span class="num">03</span>
-        <div><h4>Tests, quizzes, and assignments — handled</h4><p>Create, assign, grade. Mastery or traditional. File uploads and time tracking included.</p></div>
-      </button>
-      <button class="lo-tour-item" role="tab" aria-selected="false" aria-controls="tour-panel" data-slide="3">
-        <span class="num">04</span>
-        <div><h4>A reading record that builds a portfolio</h4><p>Log titles, time, ratings, and notes. Perfect for state portfolios and a love of reading.</p></div>
-      </button>
-      <button class="lo-tour-item" role="tab" aria-selected="false" aria-controls="tour-panel" data-slide="4">
-        <span class="num">05</span>
-        <div><h4>Beautiful report cards</h4><p>Attendance and weekly summaries too. Print them or save PDFs.</p></div>
-      </button>
-      <button class="lo-tour-item" role="tab" aria-selected="false" aria-controls="tour-panel" data-slide="5">
-        <span class="num">06</span>
-        <div><h4>Interactive activities, ready to launch</h4><p>Math quizzes, spelling bee, solar system, USA map, typing, and more — auto-graded.</p></div>
-      </button>
-    </div>
-
-    <div class="lo-tour-frame" id="tour-panel" role="tabpanel" aria-live="polite">
-      <div class="lo-window">
-        <div class="titlebar">
-          <div class="lights"><span></span><span></span><span></span></div>
-          <div class="url" id="tour-url">OatSmart · Learners</div>
-          <div style="width:30px"></div>
+<!-- menu: from scripts/site_shell.py -->
+<header class="lh">
+  <div class="lh-in lh-bar">
+    <a class="lh-logo" href="index.html"><picture><source srcset="assets/web/logo-wide-dark.webp" media="(prefers-color-scheme: dark)" /><img src="assets/web/logo-wide.webp" alt="Little Oat Learners, home" width="516" height="168" /></picture></a>
+    <button type="button" class="lh-menu" aria-expanded="false" aria-controls="lh-nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path class="bars" d="M4 7h16M4 12h16M4 17h16"/><path class="x" d="M6 6l12 12M18 6L6 18"/></svg>Menu</button>
+    <nav class="lh-nav" id="lh-nav" aria-label="Main">
+      <a href="oatsmart.html" aria-current="page">OatSmart</a>
+      <button type="button" class="lh-apps" aria-expanded="false" aria-controls="lh-panel">Phone apps<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+      <div class="lh-panel" id="lh-panel"><div class="lh-in lh-groups">
+        <div><p>Keep records</p>
+          <a class="lh-app" href="daily-work-tracker.html"><img src="assets/web/icons/tracker.webp" alt="" width="224" height="224" loading="lazy" /><span><b>Daily Work Tracker</b><small>Work, attendance and report cards</small></span></a>
+          <a class="lh-app" href="little-oat-books.html"><img src="assets/web/icons/books.webp" alt="" width="224" height="224" loading="lazy" /><span><b>Little Oat Books</b><small>A reading log for every child</small></span></a>
+          <a class="lh-app" href="star-chart.html"><img src="assets/web/icons/star.webp" alt="" width="224" height="224" loading="lazy" /><span><b>Star Chart</b><small>Stars for good habits</small></span></a>
         </div>
-        <div class="screen">
-          <img id="tour-img" src="assets/web/oatsmart-learners.webp" alt="Three students, each with their own profile" width="1600" height="1000" loading="eager" />
+        <div><p>Practice and learn</p>
+          <a class="lh-app" href="little-oat-phonics.html"><img src="assets/web/icons/reading.webp" alt="" width="224" height="224" loading="lazy" /><span><b>Little Oat Reading</b><small>Phonics, kindergarten to 5th grade</small></span></a>
+          <a class="lh-app" href="little-oat-math.html"><img src="assets/web/icons/math.webp" alt="" width="224" height="224" loading="lazy" /><span><b>Little Oat Math</b><small>Pre-K to 6th grade</small></span></a>
+          <a class="lh-app" href="little-oat-grammar.html"><img src="assets/web/icons/grammar.webp" alt="" width="224" height="224" loading="lazy" /><span><b>Little Oat Grammar</b><small>Coming soon</small></span></a>
+          <a class="lh-app" href="little-oat-writing.html"><img src="assets/web/icons/writing.webp" alt="" width="224" height="224" loading="lazy" /><span><b>Little Oat Writing</b><small>Coming soon</small></span></a>
         </div>
-      </div>
-      <div class="lo-tour-caption">
-        <span>
-          <span class="pill-sm" id="tour-pill">Learners</span>
-          &nbsp;
-          <span id="tour-counter" style="color:var(--muted)">Step 1 of 6</span>
-        </span>
-        <div class="lo-tour-nav">
-          <button id="tour-prev" aria-label="Previous feature" disabled>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
-          </button>
-          <button id="tour-next" aria-label="Next feature">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
-          </button>
+        <div><p>Together and at home</p>
+          <a class="lh-app" href="coop-connect.html"><img src="assets/web/icons/coop.webp" alt="" width="224" height="224" loading="lazy" /><span><b>Coop Connect</b><small>Run your co-op from one place</small></span></a>
+          <a class="lh-app" href="my-home-garden.html"><img src="assets/web/icons/garden.webp" alt="" width="224" height="224" loading="lazy" /><span><b>My Home Garden</b><small>Coming soon</small></span></a>
+          <a class="lh-all" href="software.html">See all the apps</a>
         </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
-     FOOTER
-     ============================================================ -->
-<footer class="site-footer">
-  <div class="foot-inner">
-    <div class="foot-brand">
-      <img src="assets/web/little-oat-llc-logo.webp" alt="Little Oat LLC logo" width="320" height="320" />
-      <p class="foot-tag">Calm, family-made homeschool tools — desktop software, mobile apps, and one day, curriculum. Built by a homeschool mom, for homeschool families.</p>
-    </div>
-    <nav class="foot-links" aria-label="Footer">
-      <a href="policies.html#privacy">Privacy Policy</a>
-      <a href="policies.html#terms">Terms of Use</a>
-      <a href="policies.html#disclaimers">Disclaimers</a>
-      <a href="mailto:support@littleoatlearners.com">Contact</a>
+      </div></div>
+      <a href="pricing.html">Pricing</a>
+      <a href="free-homeschool-printables.html">Free printables</a>
+      <a href="blog.html">Guides</a>
+      <a class="lh-try" href="oatsmart.html#download">Try OatSmart free</a>
     </nav>
   </div>
-  <div class="foot-legal">
-    <span>© 2026 Little Oat LLC. All rights reserved.</span>
-    <a href="mailto:support@littleoatlearners.com">support@littleoatlearners.com</a>
+</header>
+<!-- end menu -->
+
+<main class="lh-page">
+<nav class="lh-jump" aria-label="On this page"><div class="lh-in"><a href="#tour">What is inside</a><a href="#plans">Plans</a><a href="#questions">Questions</a></div></nav>
+
+  <section class="lh-in lh-sec lh-hero lh-scroll" id="download">
+    <div class="lh-stack">
+      <h1>Your whole homeschool, on your own computer</h1>
+      <p>OatSmart keeps the plan, the grades and the report cards for every child you teach. Try it free for 7 days, then from $4.99 a month.</p>
+      <div>
+        <div class="lh-get">
+          <a id="download-mac" data-os="mac" data-name="Mac" href="https://github.com/Streamline1175/homeschool-releases/releases/latest"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span>Mac</span></a>
+          <a id="download-windows" data-os="windows" data-name="Windows" href="https://github.com/Streamline1175/homeschool-releases/releases/latest"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M0,0H11.377V11.372H0ZM12.623,0H24V11.372H12.623ZM0,12.623H11.377V24H0Zm12.623,0H24V24H12.623"/></svg><span>Windows</span></a>
+          <a id="download-linux" data-os="linux" data-name="Linux" href="https://github.com/Streamline1175/homeschool-releases/releases/latest"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.504 0c-.155 0-.315.008-.48.021-4.226.333-3.105 4.807-3.17 6.298-.076 1.092-.3 1.953-1.05 3.02-.885 1.051-2.127 2.75-2.716 4.521-.278.832-.41 1.684-.287 2.489a.424.424 0 00-.11.135c-.26.268-.45.6-.663.839-.199.199-.485.267-.797.4-.313.136-.658.269-.864.68-.09.189-.136.394-.132.602 0 .199.027.4.055.536.058.399.116.728.04.97-.249.68-.28 1.145-.106 1.484.174.334.535.47.94.601.81.2 1.91.135 2.774.6.926.466 1.866.67 2.616.47.526-.116.97-.464 1.208-.946.587-.003 1.23-.269 2.26-.334.699-.058 1.574.267 2.577.2.025.134.063.198.114.333l.003.003c.391.778 1.113 1.132 1.884 1.071.771-.06 1.592-.536 2.257-1.306.631-.765 1.683-1.084 2.378-1.503.348-.199.629-.469.649-.853.023-.4-.2-.811-.714-1.376v-.097l-.003-.003c-.17-.2-.25-.535-.338-.926-.085-.401-.182-.786-.492-1.046h-.003c-.059-.054-.123-.067-.188-.135a.357.357 0 00-.19-.064c.431-1.278.264-2.55-.173-3.694-.533-1.41-1.465-2.638-2.175-3.483-.796-1.005-1.576-1.957-1.56-3.368.026-2.152.236-6.133-3.544-6.139zm.529 3.405h.013c.213 0 .396.062.584.198.19.135.33.332.438.533.105.259.158.459.166.724 0-.02.006-.04.006-.06v.105a.086.086 0 01-.004-.021l-.004-.024a1.807 1.807 0 01-.15.706.953.953 0 01-.213.335.71.71 0 00-.088-.042c-.104-.045-.198-.064-.284-.133a1.312 1.312 0 00-.22-.066c.05-.06.146-.133.183-.198.053-.128.082-.264.088-.402v-.02a1.21 1.21 0 00-.061-.4c-.045-.134-.101-.2-.183-.333-.084-.066-.167-.132-.267-.132h-.016c-.093 0-.176.03-.262.132a.8.8 0 00-.205.334 1.18 1.18 0 00-.09.4v.019c.002.089.008.179.02.267-.193-.067-.438-.135-.607-.202a1.635 1.635 0 01-.018-.2v-.02a1.772 1.772 0 01.15-.768c.082-.22.232-.406.43-.533a.985.985 0 01.594-.2zm-2.962.059h.036c.142 0 .27.048.399.135.146.129.264.288.344.465.09.199.14.4.153.667v.004c.007.134.006.2-.002.266v.08c-.03.007-.056.018-.083.024-.152.055-.274.135-.393.2.012-.09.013-.18.003-.267v-.015c-.012-.133-.04-.2-.082-.333a.613.613 0 00-.166-.267.248.248 0 00-.183-.064h-.021c-.071.006-.13.04-.186.132a.552.552 0 00-.12.27.944.944 0 00-.023.33v.015c.012.135.037.2.08.334.046.134.098.2.166.268.01.009.02.018.034.024-.07.057-.117.07-.176.136a.304.304 0 01-.131.068 2.62 2.62 0 01-.275-.402 1.772 1.772 0 01-.155-.667 1.759 1.759 0 01.08-.668 1.43 1.43 0 01.283-.535c.128-.133.26-.2.418-.2zm1.37 1.706c.332 0 .733.065 1.216.399.293.2.523.269 1.052.468h.003c.255.136.405.266.478.399v-.131a.571.571 0 01.016.47c-.123.31-.516.643-1.063.842v.002c-.268.135-.501.333-.775.465-.276.135-.588.292-1.012.267a1.139 1.139 0 01-.448-.067 3.566 3.566 0 01-.322-.198c-.195-.135-.363-.332-.612-.465v-.005h-.005c-.4-.246-.616-.512-.686-.71-.07-.268-.005-.47.193-.6.224-.135.38-.271.483-.336.104-.074.143-.102.176-.131h.002v-.003c.169-.202.436-.47.839-.601.139-.036.294-.065.466-.065zm2.8 2.142c.358 1.417 1.196 3.475 1.735 4.473.286.534.855 1.659 1.102 3.024.156-.005.33.018.513.064.646-1.671-.546-3.467-1.089-3.966-.22-.2-.232-.335-.123-.335.59.534 1.365 1.572 1.646 2.757.13.535.16 1.104.021 1.67.067.028.135.06.205.067 1.032.534 1.413.938 1.23 1.537v-.043c-.06-.003-.12 0-.18 0h-.016c.151-.467-.182-.825-1.065-1.224-.915-.4-1.646-.336-1.77.465-.008.043-.013.066-.018.135-.068.023-.139.053-.209.064-.43.268-.662.669-.793 1.187-.13.533-.17 1.156-.205 1.869v.003c-.02.334-.17.838-.319 1.35-1.5 1.072-3.58 1.538-5.348.334a2.645 2.645 0 00-.402-.533 1.45 1.45 0 00-.275-.333c.182 0 .338-.03.465-.067a.615.615 0 00.314-.334c.108-.267 0-.697-.345-1.163-.345-.467-.931-.995-1.788-1.521-.63-.4-.986-.87-1.15-1.396-.165-.534-.143-1.085-.015-1.645.245-1.07.873-2.11 1.274-2.763.107-.065.037.135-.408.974-.396.751-1.14 2.497-.122 3.854a8.123 8.123 0 01.647-2.876c.564-1.278 1.743-3.504 1.836-5.268.048.036.217.135.289.202.218.133.38.333.59.465.21.201.477.335.876.335.039.003.075.006.11.006.412 0 .73-.134.997-.268.29-.134.52-.334.74-.4h.005c.467-.135.835-.402 1.044-.7zm2.185 8.958c.037.6.343 1.245.882 1.377.588.134 1.434-.333 1.791-.765l.211-.01c.315-.007.577.01.847.268l.003.003c.208.199.305.53.391.876.085.4.154.78.409 1.066.486.527.645.906.636 1.14l.003-.007v.018l-.003-.012c-.015.262-.185.396-.498.595-.63.401-1.746.712-2.457 1.57-.618.737-1.37 1.14-2.036 1.191-.664.053-1.237-.2-1.574-.898l-.005-.003c-.21-.4-.12-1.025.056-1.69.176-.668.428-1.344.463-1.897.037-.714.076-1.335.195-1.814.12-.465.308-.797.641-.984l.045-.022zm-10.814.049h.01c.053 0 .105.005.157.014.376.055.706.333 1.023.752l.91 1.664.003.003c.243.533.754 1.064 1.189 1.637.434.598.77 1.131.729 1.57v.006c-.057.744-.48 1.148-1.125 1.294-.645.135-1.52.002-2.395-.464-.968-.536-2.118-.469-2.857-.602-.369-.066-.61-.2-.723-.4-.11-.2-.113-.602.123-1.23v-.004l.002-.003c.117-.334.03-.752-.027-1.118-.055-.401-.083-.71.043-.94.16-.334.396-.4.69-.533.294-.135.64-.202.915-.47h.002v-.002c.256-.268.445-.601.668-.838.19-.201.38-.336.663-.336zm7.159-9.074c-.435.201-.945.535-1.488.535-.542 0-.97-.267-1.28-.466-.154-.134-.28-.268-.373-.335-.164-.134-.144-.333-.074-.333.109.016.129.134.199.2.096.066.215.2.36.333.292.2.68.467 1.167.467.485 0 1.053-.267 1.398-.466.195-.135.445-.334.648-.467.156-.136.149-.267.279-.267.128.016.034.134-.147.332a8.097 8.097 0 01-.69.468zm-1.082-1.583V5.64c-.006-.02.013-.042.029-.05.074-.043.18-.027.26.004.063 0 .16.067.15.135-.006.049-.085.066-.135.066-.055 0-.092-.043-.141-.068-.052-.018-.146-.008-.163-.065zm-.551 0c-.02.058-.113.049-.166.066-.047.025-.086.068-.14.068-.05 0-.13-.02-.136-.068-.01-.066.088-.133.15-.133.08-.031.184-.047.259-.005.019.009.036.03.03.05v.02h.003z"/></svg><span>Linux</span></a>
+        </div>
+        <p class="lh-note" id="on-a-phone" hidden>OatSmart runs on a computer. Open this page there to download it.</p>
+        <p class="lh-note">The Mac version needs an Apple chip (M1 or newer).</p>
+      </div>
+    </div>
+    <img src="assets/web/oatsmart-dashboard.webp" alt="The OatSmart dashboard, showing one student's day" width="1600" height="1000" />
+  </section>
+
+  <section class="lh-white lh-scroll" id="tour"><div class="lh-in lh-sec lh-stack">
+    <h2>What is inside</h2>
+    <div class="lh-tour">
+      <div class="lh-rooms">
+        <button type="button" aria-pressed="true" data-picture="assets/web/oatsmart-dashboard.webp" data-alt="The dashboard, with one student's day"><b>Today's plan</b>Work due, stars, reading and attendance for each child.<small>In both plans</small></button>
+        <button type="button" aria-pressed="false" data-picture="assets/web/oatsmart-assignments.webp" data-alt="A list of assignments, to do and done"><b>Assignments and tests</b>Give work, grade it, and keep files with it.<small>In both plans</small></button>
+        <button type="button" aria-pressed="false" data-picture="assets/web/oatsmart-book-log.webp" data-alt="The book log, with a reading streak and badges"><b>Book log</b>Titles, minutes, goals and reading streaks.<small>In both plans</small></button>
+        <button type="button" aria-pressed="false" data-picture="assets/web/oatsmart-reports.webp" data-alt="A report card, ready to print or save as a PDF"><b>Report cards</b>Made from the work you log. Print them or save PDFs.<small>In both plans</small></button>
+        <button type="button" aria-pressed="false" data-picture="assets/web/oatsmart-activities.webp" data-alt="The list of lessons, worksheets and games"><b>Lessons and games</b>Math, Reading and Grammar, writing pages, worksheets, Spelling Bee and more.<small class="more">In Complete</small></button>
+        <button type="button" aria-pressed="false" data-picture="assets/web/oatsmart-solar-system.webp" data-alt="Earth in the 3D solar system, with its facts beside it"><b>The solar system</b>Visit each planet in 3D, then take a quiz.<small class="more">In Complete</small></button>
+      </div>
+      <img id="tour-picture" src="assets/web/oatsmart-dashboard.webp" alt="The dashboard, with one student's day" width="1600" height="1000" />
+    </div>
+  </div></section>
+
+  <section class="lh-in lh-sec lh-stack lh-scroll" id="plans">
+    <h2>Two plans, each for the whole family</h2>
+    <div class="lh-switch" role="group" aria-label="Pay monthly or yearly"><button type="button" data-pay="month" aria-pressed="true">Monthly</button><button type="button" data-pay="year" aria-pressed="false">Yearly, 2 months free</button></div>
+    <div class="lh-plans">
+      <article class="lh-plan">
+        <h3>Records</h3>
+        <p>For planning and keeping records.</p>
+        <p class="lh-price"><b data-month="$4.99" data-year="$49">$4.99</b><span data-month="a month" data-year="a year">a month</span></p>
+        <ul><li>Planner, calendar and attendance</li><li>Assignments, tests and grades</li><li>Report cards to print</li><li>Book log and star chart</li></ul>
+        <a class="lh-btn" href="oatsmart.html#download">Try Records free for 7 days</a>
+      </article>
+      <article class="lh-plan lilac">
+        <h3>Complete</h3>
+        <p>Everything in Records, and all the lessons.</p>
+        <p class="lh-price"><b data-month="$14.99" data-year="$149">$14.99</b><span data-month="a month" data-year="a year">a month</span></p>
+        <ul><li>Math, Reading and Grammar lessons</li><li>Writing pages and worksheets</li><li>Games, maps and the 3D solar system</li><li>Oatie Coach, on your own computer</li></ul>
+        <a class="lh-btn lilac" href="oatsmart.html#download">Try Complete free for 7 days</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="lh-in lh-scroll" id="questions" style="padding-bottom: 72px">
+    <h2>Questions</h2>
+    <div class="lh-qs">
+      <details class="lh-scroll" id="trial"><summary>How does the free trial work?</summary><p>Download the app and choose a plan inside it. You pay nothing at checkout. Your card is charged after 7 days unless you cancel before then.</p></details>
+      <details class="lh-scroll" id="cancel"><summary>How do I cancel?</summary><p>Open <a href="https://polar.sh/little-oat-learners/portal">your customer page</a> and sign in with the email you used at checkout, or <a href="mailto:support@littleoatlearners.com">email us</a> and we will do it for you.</p></details>
+      <details class="lh-scroll" id="key"><summary>I already bought a plan. Where is my key?</summary><p>It came by email when you subscribed. In the app, press “Email me my key” to get it again. If it does not arrive, <a href="mailto:support@littleoatlearners.com">email us</a>.</p></details>
+      <details class="lh-scroll" id="where"><summary>Where are my records kept?</summary><p>On your own computer. You can plan, grade and print without the internet.</p></details>
+      <details class="lh-scroll" id="computers"><summary>Which computers does it run on?</summary><p>A Mac with an Apple chip (M1 or newer), a Windows PC, or Linux.</p></details>
+    </div>
+  </section>
+
+  <dialog class="lh-ask" id="ask-age" aria-labelledby="ask-title">
+    <h2 id="ask-title">Before you download</h2>
+    <p>OatSmart is made for parents and other adults. Please confirm that you’re 18 or older.</p>
+    <form method="dialog"><div><button class="lh-btn" value="yes">I’m 18 or older</button><button class="lh-btn quiet" value="no">Cancel</button></div></form>
+  </dialog>
+</main>
+
+<!-- footer: from scripts/site_shell.py -->
+<footer class="lh-foot">
+  <div class="lh-in lh-cols">
+    <div><a class="lh-logo" href="index.html"><picture><source srcset="assets/web/logo-wide-dark.webp" media="(prefers-color-scheme: dark)" /><img src="assets/web/logo-wide.webp" alt="Little Oat Learners, home" width="516" height="168" /></picture></a><p>Homeschool tools, made by a homeschool mom.</p></div>
+    <div><h2>OatSmart</h2><a href="oatsmart.html#tour">What is inside</a><a href="oatsmart.html#download">Download</a><a href="pricing.html">Plans and prices</a></div>
+    <div><h2>Phone apps</h2><a href="index.html#records">Keep records</a><a href="index.html#practice">Practice and learn</a><a href="index.html#co-op">Run a co-op</a><a href="software.html">All the apps</a></div>
+    <div><h2>Free help</h2><a href="free-homeschool-printables.html">Printables</a><a href="texas-standards.html">Homeschooling in Texas</a><a href="blog.html">All guides</a><a href="curriculum.html">About our curriculum</a></div>
+    <div><h2>Help</h2><a href="mailto:support@littleoatlearners.com">Contact us</a><a href="oatsmart.html#key">Get my key again</a><a href="oatsmart.html#cancel">Cancel a plan</a><a href="policies.html#privacy">Privacy</a><a href="policies.html#terms">Terms of use</a><a href="policies.html#disclaimers">Disclaimers</a></div>
   </div>
+  <div class="lh-in lh-legal">© 2026 Little Oat LLC. All rights reserved.</div>
 </footer>
+<!-- end footer -->
 
-<!-- ============================================================
-     SCRIPTS
-     ============================================================ -->
-<script>
-/* ---- OS detection: promote the visitor's OS button ---------- */
-(function () {
-  var p = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || navigator.userAgent || '';
-  p = p.toLowerCase();
-  var os = 'mac';
-  if (p.indexOf('win') > -1) os = 'win';
-  else if (p.indexOf('linux') > -1 && p.indexOf('android') === -1) os = 'linux';
-  else if (p.indexOf('mac') > -1 || p.indexOf('iphone') > -1 || p.indexOf('ipad') > -1) os = 'mac';
-  document.querySelectorAll('.dl-buttons .os-btn').forEach(function (b) {
-    b.classList.add(b.dataset.os === os ? 'is-primary' : 'is-secondary');
-  });
-})();
-
-/* ---- Feature tour ----------------------------------------- */
-(function () {
-  var slides = [
-    { src: 'assets/web/oatsmart-learners.webp', pill: 'Learners', alt: "Three students, each with their own profile", url: 'OatSmart · Learners' },
-    { src: 'assets/web/oatsmart-dashboard.webp', pill: 'Dashboard', alt: "One student's day, with work due, stars and reading", url: 'OatSmart · Dashboard' },
-    { src: 'assets/web/oatsmart-assignments.webp', pill: 'Assignments', alt: "A list of assignments, to do and done", url: 'OatSmart · Assignments' },
-    { src: 'assets/web/oatsmart-book-log.webp', pill: 'Book Log', alt: "The book log, with a reading streak and badges", url: 'OatSmart · Book Log' },
-    { src: 'assets/web/oatsmart-reports.webp', pill: 'Reports', alt: "A report card, ready to print or save as a PDF", url: 'OatSmart · Reports' },
-    { src: 'assets/web/oatsmart-activities.webp', pill: 'Premium', alt: "Lessons, worksheets and games", url: 'OatSmart · Premium' },
-  ];
-  var current  = 0;
-  var img      = document.getElementById('tour-img');
-  var pill     = document.getElementById('tour-pill');
-  var counter  = document.getElementById('tour-counter');
-  var urlEl    = document.getElementById('tour-url');
-  var btnPrev  = document.getElementById('tour-prev');
-  var btnNext  = document.getElementById('tour-next');
-  var items    = document.querySelectorAll('.lo-tour-item');
-
-  function goTo(idx) {
-    if (idx < 0 || idx >= slides.length) return;
-    current = idx;
-    var s = slides[idx];
-    img.src = s.src; img.alt = s.alt;
-    pill.textContent = s.pill;
-    urlEl.textContent = s.url;
-    counter.textContent = 'Step ' + (idx + 1) + ' of ' + slides.length;
-    btnPrev.disabled = idx === 0;
-    btnNext.disabled = idx === slides.length - 1;
-    items.forEach(function (el, i) {
-      el.classList.toggle('active', i === idx);
-      el.setAttribute('aria-selected', String(i === idx));
-    });
-  }
-  btnPrev.addEventListener('click', function () { goTo(current - 1); });
-  btnNext.addEventListener('click', function () { goTo(current + 1); });
-  items.forEach(function (el) {
-    el.addEventListener('click', function () { goTo(parseInt(el.dataset.slide, 10)); });
-  });
-  btnPrev.querySelector('svg').style.transform = 'rotate(180deg)';
-  var timer = setInterval(function () {
-    goTo(current < slides.length - 1 ? current + 1 : 0);
-  }, 5000);
-  document.getElementById('tour-list').addEventListener('click', function () { clearInterval(timer); });
-  goTo(0);
-})();
-</script>
-
-<script src="js/site.js?v=20261202a"></script>
-
-<!-- Age confirmation, shown before an OatSmart download -->
-<div id="age-modal-overlay" class="age-modal-overlay" aria-hidden="true">
-  <div class="age-modal" role="dialog" aria-labelledby="age-modal-title" aria-describedby="age-modal-text" aria-modal="true">
-    <div class="age-modal-header"><h3 id="age-modal-title">Before you download</h3></div>
-    <div class="age-modal-body">
-      <p id="age-modal-text">OatSmart is made for parents and other adults. Please confirm that you&rsquo;re 18 or older.</p>
-    </div>
-    <div class="age-modal-actions">
-      <button type="button" id="age-cancel-btn" class="lo-btn outline">Cancel</button>
-      <button type="button" id="age-verify-btn" class="lo-btn primary">I&rsquo;m 18 or older</button>
-    </div>
-  </div>
-</div>
-
-<!-- After the dialog above: main.js looks it up as soon as it loads. -->
-<script src="js/main.js?v=20261226a"></script>
-
+<script src="js/site.js?v=20261226a"></script>
+<script src="js/pages.js?v=20261226a"></script>
 </body>
 </html>

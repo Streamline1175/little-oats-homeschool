@@ -13,11 +13,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/png" href="assets/web/favicon-192.png" />
 
-  <link rel="stylesheet" href="css/styles.css?v=20261201a" />
-  <link rel="stylesheet" href="css/home.css?v=20261201a" />
-  <link rel="stylesheet" href="css/site.css?v=20261225a" />
-  <link rel="stylesheet" href="css/mobile.css?v=20260801a" />
 
+  <link rel="stylesheet" href="css/layout.css?v=20261226a" />
   <link rel="canonical" href="https://littleoatlearners.com/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Little Oat Learners" />
@@ -31,297 +28,146 @@
   <meta name="twitter:card" content="summary_large_image" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "name": "Little Oat LLC", "url": "https://littleoatlearners.com/", "logo": "https://littleoatlearners.com/assets/little-oat-llc-logo.png", "alternateName": "Little Oat Learners", "email": "support@littleoatlearners.com"}, {"@type": "WebSite", "name": "Little Oat Learners", "url": "https://littleoatlearners.com/"}]}</script>
 </head>
-<body>
+<body class="lh-body">
 
-<!-- ============================================================
-     HEADER — banner + primary menu
-     ============================================================ -->
-<header class="site-header">
-  <a class="site-banner" href="index.html">
-    <img src="assets/web/website-banner-trim.webp" alt="Little Oat Learners — homeschool tools for families" width="1920" height="545" />
-  </a>
-  <nav class="site-nav" aria-label="Primary navigation">
-    <button class="nav-toggle" aria-expanded="false" aria-controls="site-menu">Menu ▾</button>
-    <ul class="nav-menu" id="site-menu">
-      <li><a href="index.html" aria-current="page">Home</a></li>
-
-      <li class="has-dropdown">
-        <a href="software.html">Software &amp; Mobile Apps
-          <svg class="caret" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-        </a>
-        <ul class="dropdown">
-          <li><a href="software.html"><span class="d-title">All software &amp; apps</span></a></li>
-          <li class="d-divider" role="separator"></li>
-          <li><a href="oatsmart.html"><span class="d-title">OatSmart</span><span class="d-sub">Desktop app · Mac · Windows · Linux</span></a></li>
-          <li><a href="star-chart.html"><span class="d-title">Star Chart</span><span class="d-sub">Mobile app · reward charts</span></a></li>
-          <li><a href="daily-work-tracker.html"><span class="d-title">Daily Work Tracker</span><span class="d-sub">Mobile app · daily assignments</span></a></li>
-          <li><a href="little-oat-books.html"><span class="d-title">Little Oat Books</span><span class="d-sub">Mobile app · reading log</span></a></li>
-          <li><a href="coop-connect.html"><span class="d-title">Coop Connect</span><span class="d-sub">Mobile app · homeschool co-ops</span></a></li>
-          <li><a href="little-oat-phonics.html"><span class="d-title">Little Oat Reading</span><span class="d-sub">Mobile app · phonics flashcards</span></a></li>
-          <li><a class="is-soon"><span class="d-title">Little Oat Worksheets</span><span class="d-sub">Mobile app · Coming soon</span></a></li>
-          <li><a href="little-oat-math.html"><span class="d-title">Little Oat Math</span><span class="d-sub">Mobile app · math practice</span></a></li>
-          <li><a href="little-oat-grammar.html"><span class="d-title">Little Oat Grammar</span><span class="d-sub">Mobile app · Coming soon</span></a></li>
-          <li><a href="little-oat-writing.html"><span class="d-title">Little Oat Writing</span><span class="d-sub">Mobile app · Coming soon</span></a></li>
-          <li><a href="my-home-garden.html"><span class="d-title">My Home Garden</span><span class="d-sub">Mobile app · Coming soon</span></a></li>
-        </ul>
-      </li>
-
-      <li class="has-dropdown">
-        <a href="curriculum.html">Curriculum
-          <svg class="caret" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-        </a>
-        <ul class="dropdown">
-          <li><a href="curriculum.html"><span class="d-title">About the curriculum</span></a></li>
-          <li><a href="free-homeschool-printables.html"><span class="d-title">Free printables</span><span class="d-sub">Attendance, planner, logs</span></a></li>
-          <li class="d-divider" role="separator"></li>
-          <li><a class="is-soon"><span class="d-title">Reading &amp; Phonics</span><span class="d-sub">Coming soon</span></a></li>
-          <li><a class="is-soon"><span class="d-title">Writing</span><span class="d-sub">Coming soon</span></a></li>
-          <li><a class="is-soon"><span class="d-title">Math</span><span class="d-sub">Coming soon</span></a></li>
-          <li><a class="is-soon"><span class="d-title">Dual Language</span><span class="d-sub">Coming soon</span></a></li>
-        </ul>
-      </li>
-
-            <li class="has-dropdown">
-        <a href="blog.html">Blog
-          <svg class="caret" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-        </a>
-        <ul class="dropdown">
-          <li><a href="blog.html"><span class="d-title">All posts</span></a></li>
-          <li class="d-divider" role="separator"></li>
-          <li><a href="blog-welcome.html"><span class="d-title">Welcome to Little Oat</span><span class="d-sub">Where I share our journey</span></a></li>
-          <li><a href="texas-standards.html"><span class="d-title">Homeschooling in Texas</span><span class="d-sub">What the law asks of you</span></a></li>
-          <li><a href="blog-daily-work-tracker.html"><span class="d-title">Why I built the Daily Work Tracker</span><span class="d-sub">The story behind the app</span></a></li>
-          <li><a href="blog-apps-work-together.html"><span class="d-title">How the apps work together</span><span class="d-sub">Reading, math, books and the tracker</span></a></li>
-          <li><a href="how-to-homeschool-kindergarten.html"><span class="d-title">How to homeschool kindergarten</span><span class="d-sub">What I learned with my first two</span></a></li>
-          <li><a href="homeschool-record-keeping.html"><span class="d-title">Homeschool record keeping</span><span class="d-sub">What I track and what I skip</span></a></li>
-        </ul>
-      </li>
-
-    </ul>
-  </nav>
-</header>
-
-<!-- ============================================================
-     ABOUT
-     ============================================================ -->
-<section class="home-about" id="about">
-  <h1>Homeschool tools, made by a <em>homeschool mom.</em></h1>
-  <p>
-    I'm a homeschooling mom, and along the way I kept building little tools to make our
-    own school days calmer and more organized. Friends started asking for them — so I
-    decided to share what I've made with other homeschool families who might find them
-    helpful too.
-  </p>
-  <div class="home-ctas">
-    <a class="lo-btn primary lg" href="#products">Get the mobile apps</a>
-    <a class="lo-btn outline lg" href="oatsmart.html#download">Try OatSmart free for 7 days</a>
-  </div>
-  <p class="home-ctas-note">Mobile apps for iPhone and Android. OatSmart for Mac, Windows and Linux.</p>
-  <p>
-    Right now that means <strong>desktop software</strong> and <strong>mobile apps</strong>,
-    with <strong>curriculum</strong> hopefully coming somewhere down the road. It's a small
-    but growing library of tools, and I add to it as I build and refine each new idea.
-  </p>
-  <p>
-    Everything here is made by a real family, for real families — no gimmicks, no clutter.
-    Just simple, thoughtful tools to help homeschooling feel a little lighter. And because
-    I know what homeschooling on a family budget looks like, I price everything with
-    homeschool families in mind — these tools are meant to be genuinely affordable.
-  </p>
-</section>
-
-<!-- ============================================================
-     PRODUCTS — what's available today
-     ============================================================ -->
-<section class="home-products" id="products">
-  <div class="section-head">
-    <span class="lo-eyebrow">Available now</span>
-    <h2>What's in the library today</h2>
-    <p>A desktop app and six mobile apps, with Little Oat Grammar, Little Oat Writing and My Home Garden on the way and more tools as I build them.</p>
-  </div>
-
-  <div class="product-grid">
-
-    <!-- OatSmart -->
-    <div class="product-card has-stores">
-      <div class="product-shot">
-        <img src="assets/web/oatsmart-dashboard.webp" alt="The OatSmart dashboard: one student's day, stars and reading" loading="lazy" width="1600" height="1000" />
-      </div>
-      <div class="product-body">
-        <span class="badge-soft">Desktop app</span>
-        <h3><a class="card-link" href="oatsmart.html">OatSmart</a></h3>
-        <p>A calm, local-first desktop app for planning your homeschool — learners, grades, book logs, calendars, and beautiful report cards, all in one tidy place.</p>
-        <span class="card-stores"><a href="oatsmart.html#download">Free 7-day trial</a></span>
-        <span class="product-cta">Learn more
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-        </span>
-      </div>
-    </div>
-
-    <!-- Star Chart -->
-    <div class="product-card has-stores">
-      <div class="product-shot is-app">
-        <img src="assets/web/star-chart-app.webp" alt="Star Chart mobile app" loading="lazy" width="640" height="640" />
-      </div>
-      <div class="product-body">
-        <span class="badge-soft mobile">Mobile app</span>
-        <h3><a class="card-link" href="star-chart.html">Star Chart</a></h3>
-        <p>A sweet, simple reward chart in your pocket. Celebrate good habits and finished work with stars your kids can watch add up — right from your phone.</p>
-        <span class="card-stores"><a href="https://apps.apple.com/us/app/star-chart-for-families/id6818681055" target="_blank" rel="noopener" aria-label="Star Chart on the App Store"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>App Store</a><a href="https://play.google.com/store/apps/details?id=com.littleoatlearners.starchart&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dindex-card" target="_blank" rel="noopener" aria-label="Star Chart on Google Play"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg>Google Play</a></span>
-        <span class="product-cta">Learn more
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-        </span>
-      </div>
-    </div>
-
-    <!-- Daily Work Tracker -->
-    <div class="product-card has-stores">
-      <div class="product-shot is-app">
-        <img src="assets/web/daily-work-tracker-app-main.webp" alt="Daily Work Tracker mobile app" loading="lazy" width="640" height="640" />
-      </div>
-      <div class="product-body">
-        <span class="badge-soft mobile">Mobile app</span>
-        <h3><a class="card-link" href="daily-work-tracker.html">Daily Work Tracker</a></h3>
-        <p>A private record book for your homeschool. Log each child&rsquo;s daily work, plan ahead, track attendance, and print report cards &mdash; all kept on your phone.</p>
-        <span class="card-stores"><a href="https://apps.apple.com/us/app/daily-homeschool-tracker/id6794979224" target="_blank" rel="noopener" aria-label="Daily Work Tracker on the App Store"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>App Store</a><a href="https://play.google.com/store/apps/details?id=com.littleoats.homeschool&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dindex-card" target="_blank" rel="noopener" aria-label="Daily Work Tracker on Google Play"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg>Google Play</a></span>
-        <span class="product-cta">Learn more
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-        </span>
-      </div>
-    </div>
-
-    <!-- Little Oat Books -->
-    <div class="product-card has-stores">
-      <div class="product-shot is-app"><img src="assets/web/little-oat-books-icon.webp" alt="Little Oat Books mobile app icon" loading="lazy" width="640" height="640" /></div>
-      <div class="product-body">
-        <span class="badge-soft mobile">Mobile app</span>
-        <h3><a class="card-link" href="little-oat-books.html">Little Oat Books</a></h3>
-        <p>A reading log for every child in your home. Log each sitting, scan a barcode to add a book, and print a reading report for your evaluator or co-op.</p>
-        <span class="card-stores"><a href="https://apps.apple.com/us/app/homeschool-book-log/id6818720462" target="_blank" rel="noopener" aria-label="Little Oat Books on the App Store"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>App Store</a><a href="https://play.google.com/store/apps/details?id=com.littleoatlearners.booklog&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dindex-card" target="_blank" rel="noopener" aria-label="Little Oat Books on Google Play"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg>Google Play</a></span>
-        <span class="product-cta">Learn more
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-        </span>
-      </div>
-    </div>
-
-    <!-- Coop Connect -->
-    <div class="product-card has-stores">
-      <div class="product-shot is-app"><img src="assets/web/app-coop.webp" alt="Coop Connect mobile app" loading="lazy" width="640" height="640" /></div>
-      <div class="product-body">
-        <span class="badge-soft mobile">Mobile app</span>
-        <h3><a class="card-link" href="coop-connect.html">Coop Connect</a></h3>
-        <p>Run your homeschool co-op from one calm place — a shared calendar with RSVPs, sign-up sheets, announcements and lesson plans. Members always join free.</p>
-        <span class="card-stores"><a href="https://apps.apple.com/us/app/homeschool-co-op-connect/id6818801807" target="_blank" rel="noopener" aria-label="Coop Connect on the App Store"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>App Store</a><a href="https://play.google.com/store/apps/details?id=com.littleoatlearners.coopconnect&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dindex-card" target="_blank" rel="noopener" aria-label="Coop Connect on Google Play"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg>Google Play</a></span>
-        <span class="product-cta">Learn more
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-        </span>
-      </div>
-    </div>
-
-    <!-- Little Oat Reading -->
-    <div class="product-card has-stores">
-      <div class="product-shot is-app"><img src="assets/web/little-oat-phonics-icon.webp" alt="Little Oat Reading mobile app icon" loading="lazy" width="640" height="640" /></div>
-      <div class="product-body">
-        <span class="badge-soft mobile">Mobile app</span>
-        <h3><a class="card-link" href="little-oat-phonics.html">Little Oat Reading</a></h3>
-        <p>Phonics flashcards for Kindergarten through 5th grade. Read aloud or listen and choose, see what each child has mastered, and log lessons straight into the Daily Work Tracker.</p>
-        <span class="card-stores"><a href="https://apps.apple.com/us/app/homeschool-reading/id6824125193" target="_blank" rel="noopener" aria-label="Little Oat Reading on the App Store"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>App Store</a><a href="https://play.google.com/store/apps/details?id=com.littleoatlearners.phonics&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dindex-card" target="_blank" rel="noopener" aria-label="Little Oat Reading on Google Play"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg>Google Play</a></span>
-        <span class="product-cta">Learn more
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-        </span>
-      </div>
-    </div>
-
-    <!-- Little Oat Math -->
-    <div class="product-card has-stores">
-      <div class="product-shot is-app"><img src="assets/web/little-oat-math-icon.webp" alt="Little Oat Math mobile app icon" loading="lazy" width="640" height="640" /></div>
-      <div class="product-body">
-        <span class="badge-soft mobile">Mobile app</span>
-        <h3><a class="card-link" href="little-oat-math.html">Little Oat Math</a></h3>
-        <p>Math practice for Pre-K through 6th grade, in seven levels. Flashcards, listen and choose, type the answer, multiple choice and hands-on activities &mdash; see what each child has mastered, and log lessons straight into the Daily Work Tracker.</p>
-        <span class="card-stores"><a href="https://apps.apple.com/us/app/homeschool-math/id6824516969" target="_blank" rel="noopener" aria-label="Little Oat Math on the App Store"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>App Store</a><a href="https://play.google.com/store/apps/details?id=com.littleoatlearners.math&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dindex-card" target="_blank" rel="noopener" aria-label="Little Oat Math on Google Play"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg>Google Play</a></span>
-        <span class="product-cta">Learn more
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-        </span>
-      </div>
-    </div>
-
-    <!-- Little Oat Grammar -->
-    <a class="product-card" href="little-oat-grammar.html">
-      <div class="product-shot is-app"><img src="assets/web/little-oat-grammar-icon.webp" alt="Little Oat Grammar mobile app icon" loading="lazy" width="640" height="640" /></div>
-      <div class="product-body">
-        <span class="badge-soft mobile">Mobile app</span>
-        <h3>Little Oat Grammar</h3>
-        <p>Grammar games for pre-K to 6th grade, with every sentence read aloud. Three games for every deck, teaching tips for you, a page showing what each child has mastered, and lessons that log straight into the Daily Work Tracker.</p>
-        <span class="avail-chips"><span class="avail-chip is-review">Android · Coming soon</span><span class="avail-chip is-review">iPhone · Coming soon</span></span>
-        <span class="product-cta">Learn more
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-        </span>
-      </div>
-    </a>
-
-    <!-- Little Oat Writing -->
-    <a class="product-card" href="little-oat-writing.html">
-      <div class="product-shot is-app"><img src="assets/web/little-oat-writing-icon.webp" alt="Little Oat Writing mobile app icon" loading="lazy" width="640" height="640" /></div>
-      <div class="product-body">
-        <span class="badge-soft mobile">Mobile app</span>
-        <h3>Little Oat Writing</h3>
-        <p>Handwriting worksheets made in seconds: letters, words, sentences, numbers, dates and names, in print or cursive, with as much tracing help as each child needs. Print them or save a PDF, and log lessons straight into the Daily Work Tracker.</p>
-        <span class="avail-chips"><span class="avail-chip is-review">Android · Coming soon</span><span class="avail-chip is-review">iPhone · Coming soon</span></span>
-        <span class="product-cta">Learn more
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-        </span>
-      </div>
-    </a>
-
-    <!-- My Home Garden -->
-    <a class="product-card" href="my-home-garden.html">
-      <div class="product-shot is-app"><img src="assets/web/my-home-garden-icon.webp" alt="My Home Garden mobile app icon" loading="lazy" width="512" height="512" /></div>
-      <div class="product-body">
-        <span class="badge-soft mobile">Mobile app</span>
-        <h3>My Home Garden</h3>
-        <p>A garden planner for adults who garden at home. Planting dates from your own frost dates and an estimated soil temperature, beds of any shape with auto-layout, pests and disease weather near you, a garden journal, and Oatie, an optional AI helper. 7 days free on Plus.</p>
-        <span class="avail-chips"><span class="avail-chip is-review">Android · Coming soon</span><span class="avail-chip is-review">iPhone · Coming soon</span></span>
-        <span class="product-cta">Learn more
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-        </span>
-      </div>
-    </a>
-
-  </div>
-</section>
-
-<!-- ============================================================
-     FREE PRINTABLES
-     ============================================================ -->
-<section class="home-printables">
-  <h2>Prefer paper? Print these free.</h2>
-  <p>An attendance record, weekly planner, daily work log, reading log and report card for your homeschool binder. No sign-up.</p>
-  <a class="lo-btn outline" href="free-homeschool-printables.html">See the free printables</a>
-</section>
-
-<!-- ============================================================
-     FOOTER
-     ============================================================ -->
-<footer class="site-footer">
-  <div class="foot-inner">
-    <div class="foot-brand">
-      <img src="assets/web/little-oat-llc-logo.webp" alt="Little Oat LLC logo" width="320" height="320" />
-      <p class="foot-tag">Calm, family-made homeschool tools — desktop software, mobile apps, and one day, curriculum. Built by a homeschool mom, for homeschool families.</p>
-    </div>
-    <nav class="foot-links" aria-label="Footer">
-      <a href="policies.html#privacy">Privacy Policy</a>
-      <a href="policies.html#terms">Terms of Use</a>
-      <a href="policies.html#disclaimers">Disclaimers</a>
-      <a href="mailto:support@littleoatlearners.com">Contact</a>
+<!-- menu: from scripts/site_shell.py -->
+<header class="lh">
+  <div class="lh-in lh-bar">
+    <a class="lh-logo" href="index.html"><picture><source srcset="assets/web/logo-wide-dark.webp" media="(prefers-color-scheme: dark)" /><img src="assets/web/logo-wide.webp" alt="Little Oat Learners, home" width="516" height="168" /></picture></a>
+    <button type="button" class="lh-menu" aria-expanded="false" aria-controls="lh-nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path class="bars" d="M4 7h16M4 12h16M4 17h16"/><path class="x" d="M6 6l12 12M18 6L6 18"/></svg>Menu</button>
+    <nav class="lh-nav" id="lh-nav" aria-label="Main">
+      <a href="oatsmart.html">OatSmart</a>
+      <button type="button" class="lh-apps" aria-expanded="false" aria-controls="lh-panel">Phone apps<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+      <div class="lh-panel" id="lh-panel"><div class="lh-in lh-groups">
+        <div><p>Keep records</p>
+          <a class="lh-app" href="daily-work-tracker.html"><img src="assets/web/icons/tracker.webp" alt="" width="224" height="224" loading="lazy" /><span><b>Daily Work Tracker</b><small>Work, attendance and report cards</small></span></a>
+          <a class="lh-app" href="little-oat-books.html"><img src="assets/web/icons/books.webp" alt="" width="224" height="224" loading="lazy" /><span><b>Little Oat Books</b><small>A reading log for every child</small></span></a>
+          <a class="lh-app" href="star-chart.html"><img src="assets/web/icons/star.webp" alt="" width="224" height="224" loading="lazy" /><span><b>Star Chart</b><small>Stars for good habits</small></span></a>
+        </div>
+        <div><p>Practice and learn</p>
+          <a class="lh-app" href="little-oat-phonics.html"><img src="assets/web/icons/reading.webp" alt="" width="224" height="224" loading="lazy" /><span><b>Little Oat Reading</b><small>Phonics, kindergarten to 5th grade</small></span></a>
+          <a class="lh-app" href="little-oat-math.html"><img src="assets/web/icons/math.webp" alt="" width="224" height="224" loading="lazy" /><span><b>Little Oat Math</b><small>Pre-K to 6th grade</small></span></a>
+          <a class="lh-app" href="little-oat-grammar.html"><img src="assets/web/icons/grammar.webp" alt="" width="224" height="224" loading="lazy" /><span><b>Little Oat Grammar</b><small>Coming soon</small></span></a>
+          <a class="lh-app" href="little-oat-writing.html"><img src="assets/web/icons/writing.webp" alt="" width="224" height="224" loading="lazy" /><span><b>Little Oat Writing</b><small>Coming soon</small></span></a>
+        </div>
+        <div><p>Together and at home</p>
+          <a class="lh-app" href="coop-connect.html"><img src="assets/web/icons/coop.webp" alt="" width="224" height="224" loading="lazy" /><span><b>Coop Connect</b><small>Run your co-op from one place</small></span></a>
+          <a class="lh-app" href="my-home-garden.html"><img src="assets/web/icons/garden.webp" alt="" width="224" height="224" loading="lazy" /><span><b>My Home Garden</b><small>Coming soon</small></span></a>
+          <a class="lh-all" href="software.html">See all the apps</a>
+        </div>
+      </div></div>
+      <a href="pricing.html">Pricing</a>
+      <a href="free-homeschool-printables.html">Free printables</a>
+      <a href="blog.html">Guides</a>
+      <a class="lh-try" href="oatsmart.html#download">Try OatSmart free</a>
     </nav>
   </div>
-  <div class="foot-legal">
-    <span>© 2026 Little Oat LLC. All rights reserved.</span>
-    <a href="mailto:support@littleoatlearners.com">support@littleoatlearners.com</a>
-  </div>
-</footer>
+</header>
+<!-- end menu -->
 
-<script src="js/site.js?v=20261202a"></script>
+<main class="lh-page">
+<section class="lh-in lh-sec lh-stack">
+    <h1>Homeschool tools, made by a <em>homeschool mom.</em></h1>
+    <div class="lh-two">
+      <article class="lh-card">
+        <div class="lh-card-text">
+          <p class="lh-where">On your computer</p>
+          <h2>OatSmart</h2>
+          <p>Plan the week, keep grades and attendance, print report cards, and teach lessons. For Mac, Windows and Linux, from $4.99 a month.</p>
+          <div class="lh-acts"><a class="lh-btn" href="oatsmart.html#download">Try it free for 7 days</a><a href="oatsmart.html">See what is inside</a></div>
+        </div>
+        <img class="lh-shot" src="assets/web/oatsmart-dashboard.webp" alt="The OatSmart dashboard, showing one student's day" width="1600" height="1000" />
+      </article>
+      <article class="lh-card lilac">
+        <div class="lh-card-text">
+          <p class="lh-where">On your phone</p>
+          <h2>Small apps for one job each</h2>
+          <p>Six for iPhone and Android, with more on the way.</p>
+          <div class="lh-acts"><a class="lh-btn lilac" href="#find">Find the right app</a></div>
+        </div>
+        <div class="lh-six">
+          <a href="daily-work-tracker.html"><img src="assets/web/icons/tracker.webp" alt="Daily Work Tracker" width="224" height="224" /></a>
+          <a href="little-oat-books.html"><img src="assets/web/icons/books.webp" alt="Little Oat Books" width="224" height="224" /></a>
+          <a href="little-oat-phonics.html"><img src="assets/web/icons/reading.webp" alt="Little Oat Reading" width="224" height="224" /></a>
+          <a href="little-oat-math.html"><img src="assets/web/icons/math.webp" alt="Little Oat Math" width="224" height="224" /></a>
+          <a href="star-chart.html"><img src="assets/web/icons/star.webp" alt="Star Chart" width="224" height="224" /></a>
+          <a href="coop-connect.html"><img src="assets/web/icons/coop.webp" alt="Coop Connect" width="224" height="224" /></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="lh-white lh-scroll" id="find">
+    <div class="lh-in lh-sec lh-stack">
+      <h2>What do you need help with?</h2>
+      <div class="lh-needs">
+        <button type="button" data-need="all" aria-pressed="true">Show everything</button>
+        <button type="button" data-need="records" aria-pressed="false">Keeping records</button>
+        <button type="button" data-need="practice" aria-pressed="false">Reading, math and writing</button>
+        <button type="button" data-need="habits" aria-pressed="false">Good habits</button>
+        <button type="button" data-need="co-op" aria-pressed="false">Running a co-op</button>
+        <button type="button" data-need="garden" aria-pressed="false">The garden</button>
+      </div>
+      <ul class="lh-list" aria-live="polite">
+        <li data-kinds="records practice habits"><a href="oatsmart.html"><img src="assets/web/icons/oatsmart.webp" alt="" width="224" height="224" loading="lazy" /><span><b>OatSmart</b><i>Everything in one place, on your computer.</i><small>From $4.99 a month</small></span></a></li>
+        <li data-kinds="records"><a href="daily-work-tracker.html"><img src="assets/web/icons/tracker.webp" alt="" width="224" height="224" loading="lazy" /><span><b>Daily Work Tracker</b><i>Log work, track attendance and print report cards.</i><small>$1.99 a month</small></span></a></li>
+        <li data-kinds="records practice"><a href="little-oat-books.html"><img src="assets/web/icons/books.webp" alt="" width="224" height="224" loading="lazy" /><span><b>Little Oat Books</b><i>A reading log for every child. Scan a barcode to add a book.</i><small>$2 a month</small></span></a></li>
+        <li data-kinds="practice"><a href="little-oat-phonics.html"><img src="assets/web/icons/reading.webp" alt="" width="224" height="224" loading="lazy" /><span><b>Little Oat Reading</b><i>Phonics cards, kindergarten to 5th grade.</i><small>$1.99 a month</small></span></a></li>
+        <li data-kinds="practice"><a href="little-oat-math.html"><img src="assets/web/icons/math.webp" alt="" width="224" height="224" loading="lazy" /><span><b>Little Oat Math</b><i>Practice from Pre-K counting to 6th grade ratios.</i><small>$1.99 a month</small></span></a></li>
+        <li data-kinds="habits"><a href="star-chart.html"><img src="assets/web/icons/star.webp" alt="" width="224" height="224" loading="lazy" /><span><b>Star Chart</b><i>Stars for good habits and finished work.</i><small>$0.99 a month</small></span></a></li>
+        <li data-kinds="co-op"><a href="coop-connect.html"><img src="assets/web/icons/coop.webp" alt="" width="224" height="224" loading="lazy" /><span><b>Coop Connect</b><i>Calendar, sign-ups and lesson plans for your co-op.</i><small>Free for members, $4.99 a month for leaders</small></span></a></li>
+        <li data-kinds="practice"><a href="little-oat-grammar.html"><img src="assets/web/icons/grammar.webp" alt="" width="224" height="224" loading="lazy" /><span><b>Little Oat Grammar</b><i>Grammar games, Pre-K to 6th grade.</i><small class="soon">Coming soon</small></span></a></li>
+        <li data-kinds="practice"><a href="little-oat-writing.html"><img src="assets/web/icons/writing.webp" alt="" width="224" height="224" loading="lazy" /><span><b>Little Oat Writing</b><i>Handwriting worksheets to print.</i><small class="soon">Coming soon</small></span></a></li>
+        <li data-kinds="practice"><div><img src="assets/web/icons/worksheets.webp" alt="" width="224" height="224" loading="lazy" /><span><b>Little Oat Worksheets</b><i>Printable lessons, Pre-K to 1st grade.</i><small class="soon">Coming soon</small></span></div></li>
+        <li data-kinds="garden"><a href="my-home-garden.html"><img src="assets/web/icons/garden.webp" alt="" width="224" height="224" loading="lazy" /><span><b>My Home Garden</b><i>Plan your garden and care for it.</i><small class="soon">Coming soon</small></span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="lh-in lh-sec lh-pair">
+    <div>
+      <h2>Free to print, no sign-up</h2>
+      <div class="lh-links">
+        <a href="assets/printables/homeschool-attendance-record.pdf"><span>Attendance record</span><span>PDF</span></a>
+        <a href="assets/printables/homeschool-weekly-planner.pdf"><span>Weekly planner</span><span>PDF</span></a>
+        <a href="assets/printables/homeschool-daily-work-log.pdf"><span>Daily work log</span><span>PDF</span></a>
+        <a href="assets/printables/homeschool-reading-log.pdf"><span>Reading log</span><span>PDF</span></a>
+        <a href="assets/printables/homeschool-report-card.pdf"><span>Report card</span><span>PDF</span></a>
+        <a href="free-homeschool-printables.html">See what each one looks like</a>
+      </div>
+    </div>
+    <div>
+      <h2>Guides for getting started</h2>
+      <div class="lh-links">
+        <a href="texas-standards.html">Homeschooling in Texas: what the law asks</a>
+        <a href="how-to-homeschool-kindergarten.html">How to homeschool kindergarten</a>
+        <a href="homeschool-record-keeping.html">Record keeping: what I track and what I skip</a>
+        <a href="blog-apps-work-together.html">How the apps work together</a>
+        <a href="blog-welcome.html">Welcome to the blog</a>
+        <a href="blog.html">See all the guides</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="lh-in" id="about" style="padding-bottom: 72px">
+    <p class="lh-story">I'm a homeschooling mom, and along the way I kept building little tools to make our own school days calmer and more organized. Friends started asking for them, so I decided to share what I've made. I price everything with homeschool families in mind.</p>
+  </section>
+</main>
+
+<!-- footer: from scripts/site_shell.py -->
+<footer class="lh-foot">
+  <div class="lh-in lh-cols">
+    <div><a class="lh-logo" href="index.html"><picture><source srcset="assets/web/logo-wide-dark.webp" media="(prefers-color-scheme: dark)" /><img src="assets/web/logo-wide.webp" alt="Little Oat Learners, home" width="516" height="168" /></picture></a><p>Homeschool tools, made by a homeschool mom.</p></div>
+    <div><h2>OatSmart</h2><a href="oatsmart.html#tour">What is inside</a><a href="oatsmart.html#download">Download</a><a href="pricing.html">Plans and prices</a></div>
+    <div><h2>Phone apps</h2><a href="index.html#records">Keep records</a><a href="index.html#practice">Practice and learn</a><a href="index.html#co-op">Run a co-op</a><a href="software.html">All the apps</a></div>
+    <div><h2>Free help</h2><a href="free-homeschool-printables.html">Printables</a><a href="texas-standards.html">Homeschooling in Texas</a><a href="blog.html">All guides</a><a href="curriculum.html">About our curriculum</a></div>
+    <div><h2>Help</h2><a href="mailto:support@littleoatlearners.com">Contact us</a><a href="oatsmart.html#key">Get my key again</a><a href="oatsmart.html#cancel">Cancel a plan</a><a href="policies.html#privacy">Privacy</a><a href="policies.html#terms">Terms of use</a><a href="policies.html#disclaimers">Disclaimers</a></div>
+  </div>
+  <div class="lh-in lh-legal">© 2026 Little Oat LLC. All rights reserved.</div>
+</footer>
+<!-- end footer -->
+
+<script src="js/site.js?v=20261226a"></script>
+<script src="js/pages.js?v=20261226a"></script>
 </body>
 </html>

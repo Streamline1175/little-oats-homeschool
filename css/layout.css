@@ -1,0 +1,221 @@
+/* Little Oat: the menu and footer on every page, and the Home, OatSmart and Pricing pages.
+   Everything here starts with lh-, so it can sit beside the older stylesheets.
+   Colors follow the visitor's light or dark setting. */
+:root {
+  --lh-bg: #fbf8f2; --lh-surface: #ffffff; --lh-ink: #1d271b; --lh-soft: #414a3c; --lh-line: #e4dfd2; --lh-sand: #f2eddf;
+  --lh-green: #37592f; --lh-green-fill: #37592f; --lh-green-bg: #dfeacf; --lh-wash: #e9f1dd;
+  --lh-lilac: #57498a; --lh-lilac-fill: #57498a; --lh-lilac-bg: #e9e2f6;
+  --lh-switch: #ece6d8; --lh-switch-on: #ffffff; --lh-outline: #b9b7a6; --lh-soon: #6a5f4a;
+  --lh-display: 'Playfair Display', Georgia, serif; --lh-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --lh-bg: #161b16; --lh-surface: #1f261f; --lh-ink: #f2f1ea; --lh-soft: #c6cec1; --lh-line: #343c33; --lh-sand: #1f251e;
+    --lh-green: #b4d8a0; --lh-green-fill: #3f6a34; --lh-green-bg: #26371f; --lh-wash: #202b1c;
+    --lh-lilac: #c9bcf2; --lh-lilac-fill: #6353a0; --lh-lilac-bg: #2e2944;
+    --lh-switch: #2b332a; --lh-switch-on: #4a5747; --lh-outline: #59634f; --lh-soon: #d3c29d;
+  }
+}
+.lh, .lh-page, .lh-foot, .lh *, .lh-page *, .lh-foot * { box-sizing: border-box; }
+.lh :focus-visible, .lh-page :focus-visible, .lh-foot :focus-visible { outline: 3px solid var(--lh-green); outline-offset: 3px; }
+.lh-in { max-width: 1228px; margin: 0 auto; padding-inline: 24px; }
+
+/* ---- Menu ---- */
+.lh { position: relative; z-index: 60; background: var(--lh-bg); color: var(--lh-ink); border-bottom: 1px solid var(--lh-line); font-family: var(--lh-body); }
+.lh-bar { display: flex; align-items: center; justify-content: space-between; gap: 28px; min-height: 80px; }
+.lh-logo { flex: none; display: block; line-height: 0; }
+.lh-logo img { width: 172px; height: 56px; }
+.lh-nav { display: flex; align-items: center; gap: 4px; }
+.lh-nav > a, .lh-apps { display: flex; align-items: center; gap: 8px; min-height: 46px; padding: 0 14px; border: 0; border-radius: 10px; background: none; color: var(--lh-ink); font: 500 16px/1.2 var(--lh-body); text-decoration: none; cursor: pointer; white-space: nowrap; }
+.lh-nav > a:hover, .lh-apps:hover, .lh-apps[aria-expanded="true"] { background: var(--lh-wash); }
+.lh-nav > a[aria-current], .lh-apps.is-here { color: var(--lh-green); font-weight: 600; }
+.lh-apps svg { transition: transform .15s; }
+.lh-apps[aria-expanded="true"] svg { transform: rotate(180deg); }
+.lh-nav > a.lh-try { margin-left: 14px; padding: 0 20px; border-radius: 999px; background: var(--lh-green-fill); color: #fff; font-weight: 600; }
+.lh-nav > a.lh-try:hover { filter: brightness(1.12); }
+.lh-menu { display: none; }
+.lh-panel { position: absolute; left: 0; right: 0; top: 100%; display: none; background: var(--lh-surface); border-bottom: 1px solid var(--lh-line); box-shadow: 0 24px 40px -20px rgba(20, 16, 8, .35); }
+.lh-panel.is-open { display: block; }
+.lh-groups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 36px; padding-block: 28px 32px; }
+.lh-groups p { margin: 0 0 8px; font-size: 14px; font-weight: 700; color: var(--lh-lilac); }
+.lh-app { display: flex; align-items: center; gap: 14px; min-height: 64px; padding: 6px 8px; margin-inline: -8px; border-radius: 12px; color: var(--lh-ink); text-decoration: none; }
+.lh-app:hover { background: var(--lh-green-bg); }
+.lh-app img { flex: none; width: 48px; height: 48px; border-radius: 12px; }
+.lh-app b { display: block; font-size: 16px; font-weight: 600; line-height: 1.35; }
+.lh-app small { display: block; font-size: 14px; line-height: 1.35; color: var(--lh-soft); }
+.lh-all { display: inline-flex; align-items: center; min-height: 46px; margin-top: 8px; color: var(--lh-green); font-weight: 600; }
+
+@media (max-width: 960px) {
+  .lh-bar { min-height: 68px; flex-wrap: wrap; gap: 0; }
+  .lh-logo img { width: 148px; height: 48px; }
+  .lh-menu { display: flex; align-items: center; gap: 9px; min-height: 46px; padding: 0 16px; border: 0; border-radius: 12px; background: var(--lh-wash); color: var(--lh-ink); font: 600 16px var(--lh-body); cursor: pointer; }
+  .lh-menu .x, .lh-menu[aria-expanded="true"] .bars { display: none; }
+  .lh-menu[aria-expanded="true"] .x { display: block; }
+  .lh-nav { display: none; flex: 1 0 100%; flex-direction: column; align-items: stretch; gap: 0; padding: 6px 0 22px; }
+  .lh-nav.is-open { display: flex; }
+  .lh-nav > a, .lh-apps { justify-content: space-between; min-height: 60px; padding: 0; border-radius: 0; border-top: 1px solid var(--lh-line); font-size: 20px; font-weight: 600; }
+  .lh-nav > a:first-child { border-top: 0; }
+  .lh-nav > a:hover, .lh-apps:hover, .lh-apps[aria-expanded="true"] { background: none; }
+  .lh-nav > a.lh-try { justify-content: center; min-height: 52px; margin: 10px 0 0; border: 0; border-radius: 999px; font-size: 17px; }
+  .lh-panel { position: static; border: 0; box-shadow: none; background: none; }
+  .lh-panel .lh-in { padding: 0; }
+  .lh-groups { grid-template-columns: 1fr; gap: 14px; padding-block: 2px 14px; }
+  .lh-groups p { margin-bottom: 2px; }
+  .lh-app { min-height: 54px; }
+  .lh-app img { width: 40px; height: 40px; border-radius: 10px; }
+}
+
+/* ---- Footer ---- */
+.lh-foot { background: var(--lh-wash); color: var(--lh-ink); font: 400 15px/1.5 var(--lh-body); }
+.lh-cols { display: grid; grid-template-columns: 1.3fr repeat(4, 1fr); gap: 32px; padding-block: 44px 28px; }
+.lh-cols p { margin: 14px 0 0; max-width: 250px; color: var(--lh-soft); }
+.lh-cols h2 { margin: 0 0 6px; font: 700 15px/1.5 var(--lh-body); letter-spacing: 0; color: var(--lh-ink); }
+.lh-cols a:not(.lh-logo) { display: block; padding: 7px 0; color: var(--lh-green); text-decoration: none; }
+.lh-cols a:hover { text-decoration: underline; }
+.lh-legal { padding-block: 0 32px; font-size: 14px; color: var(--lh-soft); }
+@media (max-width: 960px) { .lh-cols { grid-template-columns: 1fr 1fr; } .lh-cols > :first-child { grid-column: 1 / -1; } .lh-cols a:not(.lh-logo) { padding: 10px 0; } }
+
+/* ---- Shared by the three pages ---- */
+body.lh-body { margin: 0; background: var(--lh-bg); -webkit-font-smoothing: antialiased; }
+.lh-page { color: var(--lh-ink); font: 400 17px/1.55 var(--lh-body); }
+.lh-page h1, .lh-page h2 { margin: 0; font-family: var(--lh-display); font-weight: 700; color: var(--lh-ink); text-wrap: balance; }
+.lh-page h1 { font-size: clamp(36px, 5vw, 60px); line-height: 1.08; letter-spacing: -.02em; }
+.lh-page h1 em { font-weight: 600; color: var(--lh-green); }
+.lh-page h2 { font-size: clamp(29px, 3.4vw, 38px); line-height: 1.15; letter-spacing: -.01em; }
+.lh-page h3 { margin: 0; font: 700 18px/1.4 var(--lh-body); color: var(--lh-ink); }
+.lh-page p { margin: 0; }
+.lh-page img { max-width: 100%; }
+.lh-page a { color: var(--lh-green); }
+.lh-sec { padding-block: 60px; }
+.lh-white { background: var(--lh-surface); border-block: 1px solid var(--lh-line); }
+.lh-stack { display: flex; flex-direction: column; gap: 24px; }
+.lh-page .lh-btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 10px 26px; border: 0; border-radius: 999px; background: var(--lh-green-fill); color: #fff; font: 600 17px/1.3 var(--lh-body); text-align: center; text-decoration: none; cursor: pointer; }
+.lh-page .lh-btn:hover { filter: brightness(1.12); }
+.lh-page .lh-btn.lilac { background: var(--lh-lilac-fill); }
+.lh-scroll { scroll-margin-top: 16px; }
+
+/* ---- Home ---- */
+.lh-two { margin-top: 10px; display: grid; grid-template-columns: 1.5fr 1fr; gap: 24px; }
+.lh-card { display: flex; flex-direction: column; min-width: 0; border-radius: 24px; overflow: hidden; background: var(--lh-green-bg); }
+.lh-card.lilac { background: var(--lh-lilac-bg); }
+.lh-card-text { display: flex; flex-direction: column; gap: 12px; padding: 32px 32px 26px; }
+.lh-card-text > p { max-width: 540px; }
+.lh-where { font-size: 15px; font-weight: 600; color: var(--lh-green); }
+.lilac .lh-where { color: var(--lh-lilac); }
+.lh-acts { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; padding-top: 6px; }
+.lh-acts a:not(.lh-btn) { padding: 10px 0; font-weight: 600; }
+.lh-shot { display: block; width: calc(100% - 32px); height: auto; margin: auto 0 0 32px; aspect-ratio: 16 / 8.2; object-fit: cover; object-position: left top; border-radius: 14px 0 0 0; }
+.lh-six { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: auto; padding: 0 32px 32px; }
+.lh-six a { display: block; line-height: 0; border-radius: 22%; }
+.lh-six img { width: 100%; height: auto; border-radius: 22%; }
+.lh-needs { display: flex; flex-wrap: wrap; gap: 10px; }
+.lh-needs button { min-height: 46px; padding: 0 20px; border: 1.5px solid var(--lh-outline); border-radius: 999px; background: none; color: var(--lh-ink); font: 600 16px var(--lh-body); cursor: pointer; }
+.lh-needs button:hover { border-color: var(--lh-green); }
+.lh-needs button[aria-pressed="true"] { border-color: var(--lh-green-fill); background: var(--lh-green-fill); color: #fff; }
+.lh-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(340px, 100%), 1fr)); gap: 0 32px; margin: 0; padding: 0; list-style: none; }
+.lh-list > li { border-bottom: 1px solid var(--lh-line); }
+.lh-list > li[hidden] { display: none; }
+.lh-list > li > * { display: flex; gap: 18px; height: 100%; padding: 20px 0; color: var(--lh-ink); text-decoration: none; }
+.lh-list img { flex: none; width: 76px; height: 76px; border-radius: 18px; }
+.lh-list b { display: block; font-size: 18px; }
+.lh-list a:hover b { text-decoration: underline; }
+.lh-list i { display: block; font-style: normal; font-size: 16px; line-height: 1.45; color: var(--lh-soft); }
+.lh-list small { display: block; padding-top: 5px; font-size: 15px; line-height: 1.4; font-weight: 600; color: var(--lh-green); }
+.lh-list small.soon { color: var(--lh-soon); }
+.lh-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 48px 64px; }
+.lh-pair h2 { font-size: 32px; }
+.lh-links { display: flex; flex-direction: column; margin-top: 12px; }
+.lh-links a { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--lh-line); font-weight: 600; text-decoration: none; }
+.lh-links a:hover { text-decoration: underline; }
+.lh-story { max-width: 820px; font-family: var(--lh-display); font-size: clamp(21px, 2.4vw, 26px); line-height: 1.45; text-wrap: pretty; }
+
+/* ---- OatSmart and Pricing ---- */
+.lh-jump { background: var(--lh-sand); }
+.lh-jump .lh-in { display: flex; flex-wrap: wrap; gap: 0 28px; }
+.lh-jump a { padding: 12px 0; font-size: 16px; font-weight: 600; text-decoration: none; }
+.lh-jump a:hover { text-decoration: underline; }
+.lh-hero { display: grid; grid-template-columns: 1fr 1.45fr; align-items: center; gap: 48px; }
+.lh-hero h1 { font-size: clamp(36px, 4.3vw, 54px); }
+.lh-hero > img, .lh-tour > img { display: block; width: 100%; height: auto; border-radius: 16px; }
+.lh-hero > img { box-shadow: 0 26px 50px -24px rgba(20, 16, 8, .5); }
+.lh-get { margin-bottom: 10px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+.lh-get a:not(.lh-btn) { padding: 10px 0; font-weight: 600; }
+.lh-get .lh-btn { flex: 1 0 100%; max-width: 300px; min-height: 58px; font-size: 18px; order: -1; }
+.lh-get svg { flex: none; }
+.lh-get a:not(.lh-btn) svg { display: none; }
+.lh-page .lh-note { font-size: 16px; color: var(--lh-soft); }
+.lh-tour { display: grid; grid-template-columns: 1fr 1.9fr; gap: 28px 44px; align-items: start; }
+.lh-tour > img { border: 1px solid var(--lh-line); position: sticky; top: 20px; }
+.lh-rooms { display: flex; flex-direction: column; gap: 4px; }
+.lh-rooms button { padding: 14px 18px; border: 0; border-radius: 14px; background: none; color: var(--lh-soft); font: 400 16px/1.45 var(--lh-body); text-align: left; cursor: pointer; }
+.lh-rooms button:hover, .lh-rooms button[aria-pressed="true"] { background: var(--lh-green-bg); }
+.lh-rooms b { display: block; font-size: 18px; color: var(--lh-ink); }
+.lh-rooms small { display: block; padding-top: 3px; font-size: 14px; font-weight: 600; color: var(--lh-green); }
+.lh-rooms small.more { color: var(--lh-lilac); }
+.lh-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; }
+.lh-page h2.plain { font: 700 24px/1.3 var(--lh-body); letter-spacing: 0; }
+.lh-switch { align-self: flex-start; display: inline-flex; padding: 4px; border-radius: 999px; background: var(--lh-switch); }
+.lh-switch button { min-height: 46px; padding: 0 20px; border: 0; border-radius: 999px; background: none; color: var(--lh-ink); font: 600 16px var(--lh-body); cursor: pointer; }
+.lh-switch button[aria-pressed="true"] { background: var(--lh-switch-on); }
+.lh-plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 24px; }
+.lh-plan { display: flex; flex-direction: column; gap: 16px; padding: 32px; border-radius: 24px; background: var(--lh-green-bg); }
+.lh-plan.lilac { background: var(--lh-lilac-bg); }
+.lh-plan h3 { font: 700 30px/1.1 var(--lh-display); }
+.lh-price { display: flex; align-items: baseline; gap: 8px; }
+.lh-price b { font-size: 42px; line-height: 1; letter-spacing: -.02em; }
+.lh-plan ul { margin: 0 0 6px; padding-left: 20px; }
+.lh-plan li { padding: 3px 0; }
+.lh-plan .lh-btn { margin-top: auto; }
+.lh-qs details { border-bottom: 1px solid var(--lh-line); }
+.lh-qs summary { padding: 18px 0; font-size: 18px; font-weight: 600; cursor: pointer; }
+.lh-qs details p { max-width: 720px; padding-bottom: 20px; color: var(--lh-soft); }
+.lh-wide { overflow-x: auto; }
+.lh-table { width: 100%; min-width: 640px; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.lh-table th, .lh-table td { padding: 12px 16px; border-bottom: 1px solid var(--lh-line); text-align: left; font-weight: 400; vertical-align: middle; }
+.lh-table thead th { font-size: 15px; font-weight: 700; }
+.lh-table :is(th, td):first-child { padding-left: 0; }
+.lh-table :is(th, td):nth-child(n+3) { text-align: right; font-weight: 600; white-space: nowrap; }
+.lh-table :is(th, td):last-child { padding-right: 0; }
+.lh-table a { display: flex; align-items: center; gap: 14px; font-weight: 600; text-decoration: none; }
+.lh-table a:hover { text-decoration: underline; }
+.lh-table img { flex: none; width: 44px; height: 44px; border-radius: 11px; }
+
+/* ---- "Are you 18?" before a download ---- */
+.lh-ask { width: min(430px, calc(100vw - 40px)); padding: 28px; border: 0; border-radius: 20px; background: var(--lh-surface); color: var(--lh-ink); font: 400 17px/1.55 var(--lh-body); }
+.lh-ask::backdrop { background: rgba(15, 18, 14, .6); }
+.lh-ask h2 { font-size: 26px; }
+.lh-ask p { padding: 10px 0 22px; }
+.lh-ask div { display: flex; flex-wrap: wrap; gap: 10px; }
+.lh-page .lh-btn.quiet { background: var(--lh-switch); color: var(--lh-ink); }
+
+@media (max-width: 960px) {
+  .lh-sec { padding-block: 40px; }
+  .lh-two, .lh-hero, .lh-tour { grid-template-columns: minmax(0, 1fr); }
+  .lh-hero { gap: 28px; }
+  .lh-tour > img { position: static; grid-row: 1; }
+}
+@media (max-width: 640px) {
+  .lh-in { padding-inline: 20px; }
+  /* Someone on a phone is more likely to want the phone apps. */
+  .lh-two .lilac { order: -1; }
+  .lh-card-text { padding: 24px 22px 20px; }
+  .lh-six { grid-template-columns: repeat(6, 1fr); gap: 8px; padding: 0 22px 24px; }
+  .lh-shot { width: calc(100% - 22px); margin-left: 22px; }
+  .lh-acts .lh-btn, .lh-get .lh-btn { flex: 1 0 100%; max-width: none; }
+  .lh-needs button { min-height: 46px; padding: 0 16px; }
+  .lh-list img { width: 60px; height: 60px; border-radius: 14px; }
+  .lh-list > li > * { padding: 16px 0; gap: 14px; }
+  .lh-plan { padding: 24px 22px; }
+  .lh-switch { align-self: stretch; }
+  .lh-switch button { flex: 1 1 auto; padding: 0 12px; }
+}
+/* On a phone the prices matter most, so "Good for" steps aside. */
+@media (max-width: 640px) {
+  .lh-table { min-width: 0; font-size: 15px; }
+  .lh-table th, .lh-table td { padding-inline: 6px; }
+  .lh-table a { gap: 10px; }
+  .lh-table img { width: 36px; height: 36px; border-radius: 9px; }
+  .lh-table :is(th, td):nth-child(n+3) { white-space: normal; }
+  .lh-table th:nth-child(2):not([scope="row"]), .lh-table td:nth-child(2) { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .lh-apps svg { transition: none; } }

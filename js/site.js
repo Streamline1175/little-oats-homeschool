@@ -1,26 +1,40 @@
-/* Little Oat LLC — shared nav behavior (mobile toggle + dropdown accordions)
+/* Little Oat LLC — the menu on every page
    plus privacy-first page-view tracking. */
 (function () {
-  var toggle = document.querySelector('.nav-toggle');
-  var menu   = document.getElementById('site-menu');
+  var menu  = document.querySelector('.lh-menu');
+  var nav   = document.getElementById('lh-nav');
+  var apps  = document.querySelector('.lh-apps');
+  var panel = document.getElementById('lh-panel');
 
-  if (toggle && menu) {
-    toggle.addEventListener('click', function () {
-      var open = menu.classList.toggle('open');
-      toggle.setAttribute('aria-expanded', String(open));
+  function set(button, box, open) {
+    button.setAttribute('aria-expanded', String(open));
+    box.classList.toggle('is-open', open);
+  }
+  function isOpen(button) { return button.getAttribute('aria-expanded') === 'true'; }
+
+  if (menu && nav && apps && panel) {
+    /* On a phone the apps are already listed when the menu opens. */
+    menu.addEventListener('click', function () {
+      var open = !isOpen(menu);
+      set(menu, nav, open);
+      set(apps, panel, open);
+    });
+    apps.addEventListener('click', function () { set(apps, panel, !isOpen(apps)); });
+    document.addEventListener('click', function (e) {
+      if (isOpen(apps) && !isOpen(menu) && !apps.contains(e.target) && !panel.contains(e.target)) set(apps, panel, false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key !== 'Escape' || !(isOpen(apps) || isOpen(menu))) return;
+      var back = isOpen(menu) ? menu : apps;
+      set(apps, panel, false);
+      set(menu, nav, false);
+      back.focus();
+    });
+    /* A link to a place on the same page closes the menu too. */
+    nav.addEventListener('click', function (e) {
+      if (e.target.closest('a')) { set(apps, panel, false); set(menu, nav, false); }
     });
   }
-
-  /* On mobile, tapping a dropdown's top-level label opens/closes it
-     instead of navigating (desktop uses hover). */
-  var mq = window.matchMedia('(max-width: 820px)');
-  document.querySelectorAll('.nav-menu > li.has-dropdown > a').forEach(function (link) {
-    link.addEventListener('click', function (e) {
-      if (!mq.matches) return;            // desktop: follow the link
-      e.preventDefault();
-      link.parentElement.classList.toggle('open');
-    });
-  });
 
   /* ---- Blog "Listen" button ----
      Plays the recording of a post (read aloud by Wren). The audio file is
@@ -66,8 +80,7 @@
   });
 
   /* ---- Privacy-first analytics ----
-     Lives here (not main.js) so every page that loads the shared nav is
-     counted. Guarded so pages loading both site.js and main.js only fire once. */
+     Every page loads this file, so each visit is counted once. */
   if (window.__loTracked) return;
   window.__loTracked = true;
 
