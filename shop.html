@@ -610,7 +610,7 @@
       <h1>Tools and lessons that <em>play nicely</em> with OatSmart.</h1>
     </div>
     <div>
-      <p>Curriculum bundles and add-ons are one-time purchases with lifetime download access. The OatSmart app ($1.99 a month) and Premium ($6.99 a month) are subscriptions you can cancel anytime. Curriculum bundles import directly into the planner; activity packs unlock matching modules in the Premium suite.</p>
+      <p>Curriculum bundles and add-ons are one-time purchases with lifetime download access. Curriculum bundles import directly into the planner; activity packs unlock matching modules in the Premium suite.</p>
       <div class="shop-hero-stats">
         <div class="stat"><div class="stat-num" id="shop-count">—</div><div class="stat-lbl">Products live</div></div>
         <div class="stat"><div class="stat-num">2,400+</div><div class="stat-lbl">Families using</div></div>
@@ -620,7 +620,7 @@
   </section>
 
   <!-- Featured banner (Premium License) -->
-  <div class="shop-featured" id="shop-featured-banner">
+  <div class="shop-featured" id="shop-featured-banner" hidden style="display:none">
     <div class="shop-featured-copy">
       <div class="shop-featured-eb">Featured · Monthly subscription</div>
       <h2 id="feat-title">Premium Modules · Monthly</h2>
@@ -641,7 +641,7 @@
   </div>
 
   <!-- Filters -->
-  <div class="shop-filters" role="group" aria-label="Filter products">
+  <div class="shop-filters" id="shop-filters" role="group" aria-label="Filter products">
     <span class="filter-lbl">Category</span>
     <div class="chips" id="filter-chips">
       <button class="filter-chip active" data-cat="All">All</button>
@@ -789,21 +789,9 @@ var PRODUCTS_API  = 'https://api.littleoatlearners.com/api/products';
 var CHECKOUT_API  = 'https://api.littleoatlearners.com/api/checkout';
 var CART_KEY      = 'lo_cart_v1';
 
-/* ---- Fallback products (shown while API loads / unreachable) */
-var FALLBACK = [
-  { id:'p1', title:'Charlotte Mason · Year 1',    description:'A complete first-grade rhythm built around short lessons, narration, and nature study.', price:'$24.00', priceValue:24,    category:'Curriculum', grade:'K–2', subject:'Full year', buyUrl:'' },
-  { id:'p2', title:'Math Mastery Bundle',          description:'Forty unit-tests with auto-grading from counting through long division. Pairs with the Math Quiz module.', price:'$29.00', priceValue:29, category:'Curriculum', grade:'1–5', subject:'Math', buyUrl:'' },
-  { id:'p3', title:'Spelling Bee Wordlists',       description:'1,200 words across twelve themed lists with audio prompts built for the Spelling Bee module.', price:'$14.00', priceValue:14, category:'Add-on', grade:'K–6', subject:'Language', buyUrl:'' },
-  { id:'p4', title:'Reading Portfolio Pack',       description:'Printable book-log inserts, narration prompts, and an end-of-year portfolio template.', price:'$19.00', priceValue:19, category:'Curriculum', grade:'All', subject:'Reading', buyUrl:'' },
-  { id:'p5', title:'Solar System Unit Study',      description:'Six-week unit with lab cards, picture studies, and an interactive planet quiz.', price:'$18.00', priceValue:18, category:'Unit Study', grade:'3–6', subject:'Science', buyUrl:'' },
-  { id:'p6', title:'Premium Modules · Monthly',     description:'Access all 11 interactive modules: Math Quiz, Spelling Bee, Solar System, USA Map, Typing Trainer, and more. Billed monthly, cancel anytime.', price:'$6.99/mo', priceValue:6.99, category:'Premium', grade:'All', subject:'Modules', buyUrl:'', featured:true },
-  { id:'p7', title:'USA Map Drill Pack',           description:'Capitals, regions, and historical cards. Mastery tracked per state.', price:'$12.00', priceValue:12, category:'Add-on', grade:'3–8', subject:'Geography', buyUrl:'' },
-  { id:'p8', title:'Typing Trainer Workbook',      description:'Twenty paced lessons with a printable companion. Pairs with the Typing module.', price:'$9.00',  priceValue:9,  category:'Add-on', grade:'2–8', subject:'Skills', buyUrl:'' },
-  { id:'p9', title:'Nature Study · Spring',        description:'Twelve outdoor study cards, weekly journal prompts, and printable field-guide pages.', price:'$16.00', priceValue:16, category:'Unit Study', grade:'All', subject:'Science', buyUrl:'' },
-];
-
 /* ---- State ------------------------------------------------- */
 var products    = [];
+var shopFailed  = false;
 var cart        = [];
 var activeCat   = 'All';
 var activeSort  = 'featured';
@@ -949,7 +937,10 @@ function renderGrid() {
 
   var grid = $('shop-grid');
   if (filtered.length === 0) {
-    grid.innerHTML = '<p style="grid-column:1/-1;text-align:center;color:var(--muted);padding:48px 0">No products in this category yet.</p>';
+    var why = shopFailed ? 'The shop can’t be reached right now. Please try again in a few minutes.'
+      : products.length === 0 ? 'Nothing is for sale here right now. Please check back soon.'
+      : 'No products in this category yet.';
+    grid.innerHTML = '<p style="grid-column:1/-1;text-align:center;color:var(--muted);padding:48px 0">' + why + '</p>';
     return;
   }
 
@@ -1040,25 +1031,28 @@ fetch(PRODUCTS_API)
           featured:    d.category === 'Premium',
         };
       });
-    } else {
-      products = FALLBACK;
     }
+    /* Forget anything in the cart that is no longer sold */
+    cart = cart.filter(function(it) { return products.some(function(p) { return p.id === it.id; }); });
+    saveCart();
     afterLoad();
   })
   .catch(function() {
-    products = FALLBACK;
+    shopFailed = true;
     afterLoad();
   });
 
 function afterLoad() {
   /* Update product count */
   var countEl = $('shop-count');
-  if (countEl) countEl.textContent = products.length;
+  if (countEl) countEl.textContent = shopFailed ? '—' : products.length;
+  $('shop-filters').style.display = products.length ? '' : 'none';
 
   /* Update featured banner */
   var feat = products.find(function(p) { return p.featured; }) ||
              products.find(function(p) { return p.category === 'Premium'; });
   if (feat) {
+    var banner = $('shop-featured-banner'); banner.hidden = false; banner.style.display = '';
     var t = $('feat-title'); if (t) t.textContent = feat.title;
     var d = $('feat-desc');  if (d) d.textContent = feat.description;
     var pr = $('feat-price'); if (pr) pr.textContent = feat.price;
