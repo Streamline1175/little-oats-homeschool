@@ -18,7 +18,7 @@ PRACTICE = [('little-oat-phonics', 'reading', 'Little Oat Reading', 'Phonics, ki
             ('little-oat-math', 'math', 'Little Oat Math', 'Pre-K to 6th grade'),
             ('little-oat-grammar', 'grammar', 'Little Oat Grammar', 'Coming soon'),
             ('little-oat-writing', 'writing', 'Little Oat Writing', 'Coming soon')]
-TOGETHER = [('coop-connect', 'coop', 'Coop Connect', 'Run your co-op from one place'),
+TOGETHER = [('coop-connect', 'coop', 'Co-op Connect', 'Run your co-op from one place'),
             ('my-home-garden', 'garden', 'My Home Garden', 'Coming soon')]
 GROUPS = [('Keep records', RECORDS), ('Practice and learn', PRACTICE), ('Together and at home', TOGETHER)]
 GUIDES = {'blog', 'texas-standards', 'how-to-homeschool-kindergarten', 'homeschool-record-keeping',
