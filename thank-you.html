@@ -207,68 +207,30 @@
             </div>
 
             <h1>Thank You!</h1>
-            <p class="lead">Your order has been successfully placed.</p>
-
-            <div class="order-summary">
-                <h2>Order Summary</h2>
-                <div class="order-detail">
-                    <span class="order-detail-label">Items Purchased</span>
-                    <span class="order-detail-value" id="item-count">-</span>
-                </div>
-                <div class="order-detail">
-                    <span class="order-detail-label">Order Total</span>
-                    <span class="order-detail-value" id="order-total">-</span>
-                </div>
-            </div>
+            <p class="lead">Your purchase went through.</p>
 
             <div class="next-steps">
                 <h3>What happens next?</h3>
                 <ul>
-                    <li>Check your email for order confirmation</li>
-                    <li>You'll receive download links for your products</li>
-                    <li>Access your purchases anytime from your account</li>
-                    <li>Need help? Contact us anytime</li>
+                    <li>Look for an email with your receipt and your license key</li>
+                    <li>In OatSmart, paste the key where it asks for one</li>
+                    <li>No email? Write to <a href="mailto:support@littleoatlearners.com">support@littleoatlearners.com</a></li>
                 </ul>
             </div>
 
             <div class="action-buttons">
-                <a href="index.html" class="btn primary">
+                <a href="/" class="btn primary">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                         <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
                         <polyline points="9 22 9 12 15 12 15 22" />
                     </svg>
                     Back to Home
                 </a>
-                <a href="curriculum.html" class="btn outline">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <path
-                            d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
-                    </svg>
-                    Continue Shopping
-                </a>
+                <a href="oatsmart.html" class="btn outline">Go to OatSmart</a>
             </div>
         </div>
     </div>
 
-    <script>
-        // Get URL parameters
-        const urlParams = new URLSearchParams(window.location.search);
-        const itemCount = urlParams.get('items');
-        const total = urlParams.get('total');
-
-        // Display order details
-        if (itemCount) {
-            document.getElementById('item-count').textContent = itemCount + (itemCount === '1' ? ' item' : ' items');
-        } else {
-            document.getElementById('item-count').textContent = 'Your items';
-        }
-
-        if (total) {
-            document.getElementById('order-total').textContent = '$' + parseFloat(total).toFixed(2);
-        } else {
-            document.getElementById('order-total').textContent = 'Processing...';
-        }
-    </script>
 </body>
 
 </html>

@@ -13,7 +13,7 @@
     return true;
   }
   needs.forEach(function (b) { b.addEventListener('click', function () { show(b.dataset.need); }); });
-  /* The footer links straight to one kind of app, such as index.html#records. */
+  /* The footer links straight to one kind of app, such as /#records. */
   function fromAddress() {
     var name = location.hash.slice(1);
     if (needs.length && show(name)) document.getElementById('find').scrollIntoView();

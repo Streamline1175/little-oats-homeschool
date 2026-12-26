@@ -1,13 +1,14 @@
 """Writes the same menu and footer into every page. Change them here, then run:  python3 scripts/site_shell.py
 
 Each page keeps a pair of comments around its menu and its footer, and only what is between them is rewritten.
+Link home as "/", never "index.html": on Android the Co-op app opens every address that starts with /i.
 Pages without a menu (404, thank-you and the ones that only send visitors on) are left alone.
 """
 import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-STYLES = '<link rel="stylesheet" href="css/layout.css?v=20261226d" />'
+STYLES = '<link rel="stylesheet" href="css/layout.css?v=20261226e" />'
 SCRIPT = 'js/site.js?v=20261226a'
 
 RECORDS = [('daily-work-tracker', 'tracker', 'Daily Work Tracker', 'Work, attendance and report cards'),
@@ -25,8 +26,8 @@ GUIDES = {'blog', 'texas-standards', 'how-to-homeschool-kindergarten', 'homescho
 
 FOOTER = [
     ('OatSmart', [('oatsmart.html#tour', 'What is inside'), ('oatsmart.html#download', 'Download'), ('pricing.html', 'Plans and prices')]),
-    ('Phone apps', [('index.html#records', 'Keep records'), ('index.html#practice', 'Practice and learn'),
-                    ('index.html#co-op', 'Run a co-op'), ('software.html', 'All the apps')]),
+    ('Phone apps', [('/#records', 'Keep records'), ('/#practice', 'Practice and learn'),
+                    ('/#co-op', 'Run a co-op'), ('software.html', 'All the apps')]),
     ('Free help', [('free-homeschool-printables.html', 'Printables'), ('texas-standards.html', 'Homeschooling in Texas'),
                    ('blog.html', 'All guides'), ('curriculum.html', 'About our curriculum')]),
     ('Help', [('mailto:support@littleoatlearners.com', 'Contact us'), ('oatsmart.html#key', 'Get my key again'),
@@ -34,7 +35,7 @@ FOOTER = [
               ('policies.html#terms', 'Terms of use'), ('policies.html#disclaimers', 'Disclaimers')]),
 ]
 
-LOGO = ('<a class="lh-logo" href="index.html"><picture><source srcset="assets/web/logo-wide-dark.webp" media="(prefers-color-scheme: dark)" />'
+LOGO = ('<a class="lh-logo" href="/"><picture><source srcset="assets/web/logo-wide-dark.webp" media="(prefers-color-scheme: dark)" />'
         '<img src="assets/web/logo-wide.webp" alt="Little Oat Learners, home" width="516" height="168" /></picture></a>')
 CARET = ('<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" '
          'stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>')
