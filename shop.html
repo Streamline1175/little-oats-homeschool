@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Shop curriculum bundles, premium licenses, and add-ons for Little Oat Learners. One-time purchases with lifetime access. Secure checkout via Polar." />
+  <meta name="description" content="Shop curriculum bundles, add-ons and OatSmart subscriptions from Little Oat Learners. Subscriptions are billed monthly, cancel anytime. Secure checkout via Polar." />
   <title>Shop | Little Oat Learners</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -565,7 +565,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Little Oat Learners" />
   <meta property="og:title" content="Shop" />
-  <meta property="og:description" content="Shop curriculum bundles, premium licenses, and add-ons for Little Oat Learners. One-time purchases with lifetime access. Secure checkout via Polar." />
+  <meta property="og:description" content="Shop curriculum bundles, add-ons and OatSmart subscriptions from Little Oat Learners. Subscriptions are billed monthly, cancel anytime. Secure checkout via Polar." />
   <meta property="og:url" content="https://littleoatlearners.com/shop.html" />
   <meta property="og:image" content="https://littleoatlearners.com/assets/social/index.jpg" />
   <meta property="og:image:width" content="1200" />
@@ -610,7 +610,7 @@
       <h1>Tools and lessons that <em>play nicely</em> with OatSmart.</h1>
     </div>
     <div>
-      <p>Every product here is a one-time purchase with lifetime download access, priced to stay affordable for homeschool families. Curriculum bundles import directly into the planner; activity packs unlock matching modules in the Premium suite.</p>
+      <p>Curriculum bundles and add-ons are one-time purchases with lifetime download access. The OatSmart app ($1.99 a month) and Premium ($6.99 a month) are subscriptions you can cancel anytime. Curriculum bundles import directly into the planner; activity packs unlock matching modules in the Premium suite.</p>
       <div class="shop-hero-stats">
         <div class="stat"><div class="stat-num" id="shop-count">—</div><div class="stat-lbl">Products live</div></div>
         <div class="stat"><div class="stat-num">2,400+</div><div class="stat-lbl">Families using</div></div>
@@ -622,7 +622,7 @@
   <!-- Featured banner (Premium License) -->
   <div class="shop-featured" id="shop-featured-banner">
     <div class="shop-featured-copy">
-      <div class="shop-featured-eb">Featured · Lifetime license</div>
+      <div class="shop-featured-eb">Featured · Monthly subscription</div>
       <h2 id="feat-title">Premium Modules · Monthly</h2>
       <p id="feat-desc">Access all 11 interactive modules for $6.99/month — Math Quiz, Spelling Bee, Solar System, USA Map, Typing Trainer, and more. Cancel anytime.</p>
       <div class="shop-featured-price">
@@ -691,8 +691,8 @@
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.5-9-9.5C1.6 6 5 3 8 3c2 0 3 1 4 2.5C13 4 14 3 16 3c3 0 6.4 3 5 7.5-2 5-9 9.5-9 9.5z"/></svg>
       </span>
       <div>
-        <h3>Lifetime access</h3>
-        <p>One payment, yours forever. Free updates included. No subscription, ever, on curriculum bundles.</p>
+        <h3>Curriculum is yours to keep</h3>
+        <p>Curriculum bundles are one payment, with free updates and no subscription. OatSmart and Premium are billed monthly.</p>
       </div>
     </div>
   </div>
@@ -774,7 +774,7 @@
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="11" width="15" height="9" rx="2"/><path d="M8 11V8a4 4 0 1 1 8 0v3"/></svg>
       <span id="cart-checkout-label">Checkout · $0.00</span>
     </button>
-    <p class="cart-legal">Secure one-time payment via Polar (built on Stripe). Lifetime download access.</p>
+    <p class="cart-legal">Secure payment via Polar (built on Stripe). Subscriptions renew monthly until you cancel.</p>
   </div>
 </div>
 
@@ -1030,7 +1030,7 @@ fetch(PRODUCTS_API)
           id:          String(d.id || 'api-' + i),
           title:       d.title || 'Untitled',
           description: d.description || '',
-          price:       d.price || '$0.00',
+          price:       (d.price || '$0.00') + (d.is_subscription && d.interval ? (d.interval === 'year' ? '/yr' : '/mo') : ''),
           priceValue:  parseFloat(String(d.price || '0').replace(/[^0-9.]/g, '')) || 0,
           category:    d.category || 'Curriculum',
           grade:       d.grade || '',
