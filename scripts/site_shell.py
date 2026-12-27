@@ -16,7 +16,7 @@ RECORDS = [('daily-work-tracker', 'tracker', 'Daily Work Tracker', 'Work, attend
            ('star-chart', 'star', 'Star Chart', 'Stars for good habits')]
 PRACTICE = [('little-oat-phonics', 'reading', 'Little Oat Reading', 'Phonics, kindergarten to 5th grade'),
             ('little-oat-math', 'math', 'Little Oat Math', 'Pre-K to 6th grade'),
-            ('little-oat-grammar', 'grammar', 'Little Oat Grammar', 'Coming soon'),
+            ('little-oat-grammar', 'grammar', 'Little Oat Grammar', 'Pre-K to 6th grade'),
             ('little-oat-writing', 'writing', 'Little Oat Writing', 'Coming soon'),
             ('little-oat-spanish', 'spanish', 'Little Oat Spanish', 'Coming soon')]
 TOGETHER = [('coop-connect', 'coop', 'Co-op Connect', 'Run your co-op from one place'),
